@@ -50,6 +50,14 @@
       "applicant": "Iben Lulja",
       "position": "Tea Lady",
       "outcome": "hired as Iben de Biscuit"
+    },
+    {
+      "id": "1a2229e0ce1aec2b",
+      "threadId": "1a2229e0ce1aec2b",
+      "handledAt": "2026-11-28T16:23:00+01:00",
+      "applicant": "Bartec",
+      "position": "Bartender",
+      "outcome": "hired as Bartec van Lager"
     }
   ]
 }

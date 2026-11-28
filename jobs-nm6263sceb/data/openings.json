@@ -83,12 +83,6 @@
       "title": "Mail Boy",
       "blurb": "You collect, sort and deliver the studio's post, packages and proofs, and you take finished work to the client, the typographer and the printer. You keep the mailroom in order and make the rounds of the desks through the day.",
       "fit": "You'll be good at this if you can tell which envelope is urgent before it is opened."
-    },
-    {
-      "id": "bartender",
-      "title": "Bartender",
-      "blurb": "You stock and run the studio bar, and you serve drinks to staff, clients and guests at lunches, pitches and late work. You keep the glasses, the ice and the bar accounts in order, and you know when a meeting needs a tray and when it should be left alone.",
-      "fit": "You'll be good at this if you can pour a proper drink and step back until you are wanted."
     }
   ],
   "reservedOpenings": [
