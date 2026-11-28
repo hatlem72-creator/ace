@@ -33,12 +33,12 @@
       "front": false
     },
     {
-      "id": "bartec-van-lager",
-      "name": "Bartec van Lager",
+      "id": "bartec-van-schnobozlay",
+      "name": "Bartec van Schnobozlay",
       "position": "Bartender",
-      "bio": "The hockey hair was accepted as a character reference, and it was enough for the desk. Frydenlund is the house pour. He has met the floor once, and has been more careful with the glasses since.",
-      "portrait": "team/img/hires/bartec-van-lager.jpg?v=3",
-      "portraitWebp": "team/img/hires/bartec-van-lager.webp?v=3",
+      "bio": "Hired for the hair, full stop. Bartending skills: zero, but he is keen to learn. Until then he has graciously agreed to start behind the minibar.",
+      "portrait": "team/img/hires/bartec-van-schnobozlay.jpg",
+      "portraitWebp": "team/img/hires/bartec-van-schnobozlay.webp",
       "hiredAt": "2026-11-28",
       "realFirst": "Bartec"
     }
