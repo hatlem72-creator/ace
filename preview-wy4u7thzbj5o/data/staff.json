@@ -43,6 +43,9 @@
       "realFirst": "Bartec"
     }
   ],
+  "teamOmit": [
+    "bartec-van-schnobozlay"
+  ],
   "frontOmit": [
     "ken-mctune",
     "iben-de-biscuit"

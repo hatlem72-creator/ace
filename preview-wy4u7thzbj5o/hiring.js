@@ -246,12 +246,34 @@
     box.hidden = !show;
   }
 
+  function teamOmitList(staff) {
+    return (staff && staff.teamOmit) || [];
+  }
+
+  function isOmittedFromTeam(h, omit) {
+    if (!h) return true;
+    var id = h.id || "";
+    var i;
+    for (i = 0; i < omit.length; i++) {
+      if (id === omit[i] || (omit[i] && id.indexOf(omit[i]) === 0)) return true;
+    }
+    return false;
+  }
+
   function renderHires(staff) {
     var wrap = document.getElementById("junior-desks");
     var grid = document.getElementById("friend-hires");
     if (!wrap || !grid) return;
     var onFront = !!document.querySelector(".page.front");
     var hires = onFront ? frontHires(staff) : ((staff && staff.hires) || []);
+    if (!onFront) {
+      var teamOmit = teamOmitList(staff);
+      if (teamOmit.length) {
+        hires = hires.filter(function (h) {
+          return !isOmittedFromTeam(h, teamOmit);
+        });
+      }
+    }
     if (!hires.length) {
       wrap.hidden = true;
       syncFrontStaff();
