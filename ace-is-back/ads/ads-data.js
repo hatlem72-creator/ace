@@ -69,7 +69,7 @@ window.VINYL_ADS = {
   /* house ads: standard on every music site */
   shop: {
     url: "https://recordstoreday.com/Stores", label: "Find a shop near you", color: "#ff7a18",
-    img: "ad-vinyl-heaven", width: 1280, height: 720,
+    img: "ad-vinyl-heaven", width: 1280, height: 720, v: 2,
     alt: "A smiling 1970s advertising man with long feathered hair and a mustache, in a mustard jacket and a teal-and-magenta patterned tank top, stands in the open doorway of a colourful record shop and beckons you in with both arms open. A neon sign in the window reads VINYL HEAVEN, and crates of colourful records sit on the sidewalk.",
     head: "Come on in — Vinyl Heaven is open!",
     line: "“Step inside, friend. The good stuff is in the crates.” — The Ad Man",
