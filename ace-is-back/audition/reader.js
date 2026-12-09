@@ -19,7 +19,7 @@ const VT = '<span class="vt">Ace’s version</span>', JK = '<span class="vt">Jok
 STORY.panels.forEach((p, i) => {
   const s = document.createElement('section');
   const c = p.cam;
-  s.className = 'page panel-page' + (p.spread ? ' spread' : '') + (p.rattle ? ' rattle' : '') + (['pan', 'zoomout', 'panout'].includes(p.kb) ? ' ' + p.kb : '') + (p.mtop === 'right' ? ' mtop-r' : '')
+  s.className = 'page panel-page' + (p.spread ? ' spread' : '') + (p.rattle ? ' rattle' : '') + (['pan', 'zoomout', 'panout'].includes(p.kb) ? ' ' + p.kb : '') + (p.mtop === 'right' ? ' mtop-r' : '') + (p.mmid ? ' mmid' : '')
     + (c ? ' cam' + (c.km || c.mkm ? ' cam3' : '') : '') + (p.pulse ? ' pulse' : '');
   s.setAttribute('aria-label', `Panel ${i + 1} of ${STORY.panels.length}`);
   if (p.buzz) s.dataset.buzz = p.buzz;

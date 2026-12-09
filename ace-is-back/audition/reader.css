@@ -277,3 +277,4 @@ body.dark .dots button{border-color:#f4ecd6}body.dark .dots button.on{background
   .page.on .panel img,.panel img{animation:none!important;transform:none}
 }
 /* the intro page keeps its landscape art but fits a tall phone */
+.mmid .tl{top:45%}.mmid .lt.top{top:45%}.mmid .lt.top .bit{max-width:52%}

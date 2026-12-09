@@ -40,7 +40,7 @@ const STORY = {
       bits: [ {t: "sfx", x: 50, y: 50, mx: 50, my: 50, rot: -8, size: 1.05, text: "SKRAWWNG!"},
               {t: "cap", pos: "tl", mini: true, text: "The new guy walks in, plugs in and starts playing. While the band is still talking to Bob."},
               {t: "quote", pos: "bc", text: "He walked right past us, didn’t say a word or anything.", who: "Gene Simmons, in an ’80s TV feature"} ] },
-    { img: "a08-knockout", kb: "still", rattle: true, alt: "Extreme low angle in the egg-carton loft: a gigantic, very tall bearded bassist in a black leather jacket with a gold chain and a dollar-sign pendant towers menacingly, glaring and jabbing a finger down, while the much smaller masked rocker leans back away from him, one hand raised, intimidated.",
+    { img: "a08-knockout", kb: "still", rattle: true, mmid: true, alt: "Extreme low angle in the egg-carton loft: a gigantic, very tall bearded bassist in a black leather jacket with a gold chain and a dollar-sign pendant towers menacingly, glaring and jabbing a finger down, while the much smaller masked rocker leans back away from him, one hand raised, intimidated.",
       bits: [ {t: "quote", pos: "tl", text: "Buddy, you better sit down before I knock you out. What are you doing? We’re talking.", who: GS},
               {t: "quote", pos: "br", text: "Ah, okay.", who: "Ace, as Gene remembers it"} ] },
     { img: "a09-form", kb: "still", alt: "On a stained mattress among crushed beer cans, the masked rocker leans back on one elbow and pushes away a clipboard with a job application that the curly-haired singer holds out with a raised eyebrow.",
