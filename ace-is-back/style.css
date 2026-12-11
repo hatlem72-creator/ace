@@ -15,6 +15,9 @@ a{color:inherit}
 .topbar-in{max-width:var(--wrap);margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:28px}
 .mark{display:inline-flex;align-items:baseline;gap:8px;text-decoration:none;white-space:nowrap}
 .mark .m1{font:400 28px/1 var(--hand);letter-spacing:1px;color:var(--yel);-webkit-text-stroke:1px #000;text-shadow:2px 2px 0 var(--red)}
+.mark{align-items:center}
+.mark .m-logo+.m2,.mark picture+.m2{white-space:normal;width:10.6em;line-height:1.5}
+.mark .m-logo{display:block;height:44px;width:auto;filter:drop-shadow(0 1px 1px rgba(0,0,0,.55))}
 .mark .m2{font:600 11px/1 var(--ui);letter-spacing:.28em;text-transform:uppercase;color:#cfcfd8}
 .nav{display:flex;gap:22px;font:600 13px/1 var(--ui);letter-spacing:.06em;text-transform:uppercase}
 .nav a{text-decoration:none;color:#b9b9c6;padding:8px 0;border-bottom:2px solid transparent;white-space:nowrap}
@@ -101,6 +104,7 @@ a{color:inherit}
   .topbar-in{flex-wrap:wrap;gap:6px 18px;padding:10px 16px}
   .nav{gap:16px;font-size:12px;overflow-x:auto;width:100%}
   .mark .m1{font-size:24px}
+  .mark .m-logo{height:36px}
   .slot-leader{display:none}
   .slot-mobile{display:block;margin:0 0 40px}
   .page{padding:22px 16px 0}

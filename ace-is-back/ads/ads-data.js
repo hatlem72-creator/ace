@@ -155,6 +155,7 @@ window.VINYL_ADS = {
       alt: "Vintage magazine ad headed JBL — The new Lancer 66. A woman in a mustard dress leans on a stack of components beside a JBL Lancer 66 loudspeaker. The headline at the bottom reads Feel the Music."
     },
     "pioneer-catalog": {
+      v: "20261211f",
       color: "#e85d04", img: "ad-pioneer-catalog", width: 960, height: 2080,
       label: "Vintage Pioneer catalog-style magazine advertisement",
       alt: "Tall vintage catalog-style magazine page headed What a Pair!, for Pioneer and Stereo Discounters. A woman in a printed tank and denim shorts sits atop a stack of hi-fi components, with a speaker, a turntable, merch and a mail-order coupon on the page."

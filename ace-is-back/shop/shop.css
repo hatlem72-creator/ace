@@ -85,3 +85,7 @@ body.shop{background:#f4ecdc;color:#2b2019}
 .style-toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .style-toggle button:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
 .tee .prod-k{margin-bottom:8px}
+
+/* 11 tees: centre the last odd card in the 2-column grid */
+.tees .shelf-grid .tee:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc((100% - 48px) / 2)}
+@media (max-width:700px){.tees .shelf-grid .tee:last-child:nth-child(odd){grid-column:auto;width:auto}}
