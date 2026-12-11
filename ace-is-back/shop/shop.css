@@ -1,0 +1,87 @@
+/* Ace Is Back! Shop: a 1975 boutique catalogue on warm paper */
+body.shop{background:#f4ecdc;color:#2b2019}
+.shop .cat{--paper:#f4ecdc;--ink:#2b2019;--soft:#6e5e50;--rust:#c2512b;--green:#2f6a45;--mustard:#d9a13a;--rule:#dccfb6;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;max-width:1240px;margin:0 auto;padding:56px 32px 20px}
+.shop .nav a[aria-current]{border-color:var(--yel)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:56px;align-items:center;margin:0 0 110px}
+.hero-k,.shelf-n,.prod-k{font:600 11px/1.3 var(--ui);letter-spacing:.24em;text-transform:uppercase;color:var(--rust);margin:0 0 14px}
+.hero-h{margin:0 0 22px;font:400 clamp(54px,7vw,96px)/.92 var(--serif);font-style:italic;letter-spacing:-.035em;color:var(--ink)}
+.hero-h .awk{display:block;margin-top:8px;font:400 .5em/1 var(--hand);font-style:normal;letter-spacing:2px;color:var(--rust);transform:rotate(-4deg);transform-origin:left;text-shadow:2px 2px 0 var(--mustard)}
+.hero-d{margin:0 0 18px;font:400 18px/1.65 var(--serif);color:#3d3027;max-width:36ch}
+.hero-fine{margin:0 0 28px;font-size:14px;line-height:1.55;color:var(--soft)}
+.hero-nav{display:flex;flex-wrap:wrap;gap:10px}
+.hero-nav a{font:600 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:11px 16px;border:1px solid var(--ink);border-radius:999px;transition:background .2s,color .2s}
+.hero-nav a:hover{background:var(--ink);color:var(--paper)}
+.hero-pic{margin:0;border-radius:4px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(60,35,15,.55)}
+.hero-pic img{display:block;width:100%;height:auto}
+/* shelves */
+.shelf{margin:0 0 120px}
+.shelf-head{display:grid;grid-template-columns:90px minmax(0,auto) minmax(0,1fr);gap:0 32px;align-items:baseline;padding:0 0 22px;margin:0 0 44px;border-bottom:1px solid var(--rule)}
+.shelf-n{margin:0;font:400 15px/1 var(--serif);font-style:italic;letter-spacing:0;color:var(--rust);text-transform:none}
+.shelf-h{margin:0;font:400 clamp(38px,4.4vw,58px)/1 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+.shelf-l{margin:0;justify-self:end;max-width:46ch;font:400 15px/1.6 var(--ui);color:var(--soft);text-align:right}
+.shelf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:64px 40px}
+.prints .shelf-grid,.mugs .shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 56px;max-width:880px;margin:0 auto}
+.tees .shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 48px}
+.fabrics .shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 56px;max-width:880px;margin:0 auto}
+.prod{margin:0}
+.prod-pic{margin:0 0 20px;overflow:hidden;border-radius:3px;background:#e6dac3;aspect-ratio:4/5}
+.tees .prod-pic{aspect-ratio:4/3}
+.prod-pic picture,.prod-pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.prod:hover .prod-pic img,.feature:hover .prod-pic img{transform:scale(1.03)}
+.prod-k{margin:0 0 8px;font-size:10.5px}
+.prod-h{margin:0 0 8px;font:400 25px/1.15 var(--serif);letter-spacing:-.015em;color:var(--ink)}
+.tees .prod-h{font-size:28px}
+.prod-d{margin:0 0 18px;font:400 italic 16px/1.5 var(--serif);color:#5a4a3d}
+.prod-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;border-top:1px solid var(--rule)}
+.price{font:600 15px/1 var(--ui);letter-spacing:.02em;color:var(--ink)}
+.notify{font:600 11px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:999px;padding:10px 15px;cursor:pointer;transition:background .2s,color .2s}
+.notify:hover{background:var(--ink);color:var(--paper)}
+.notify:focus-visible,.hero-nav a:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.notify.done{background:var(--green);border-color:var(--green);color:#fff;cursor:default}
+/* fabrics feature */
+.feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;align-items:end;margin:0 0 72px}
+.feature .feature-pic{aspect-ratio:16/9;margin:0}
+.feature-txt .prod-h{font-size:34px}
+/* small print */
+.colophon{max-width:640px;margin:0 auto 20px;text-align:center;padding-top:40px;border-top:1px solid var(--rule)}
+.colophon p{margin:0 0 18px;font:400 italic 15px/1.65 var(--serif);color:var(--soft)}
+.shop .back{font:600 13px/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--rust);text-decoration:none}
+.shop .foot{margin-top:40px}
+@media (max-width:1020px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:36px;margin-bottom:80px}
+  .hero-pic{order:-1}
+  .shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fabrics .shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shelf-head{grid-template-columns:60px minmax(0,1fr)}
+  .shelf-l{grid-column:2;justify-self:start;text-align:left;margin-top:12px}
+  .feature{grid-template-columns:minmax(0,1fr);gap:22px}
+}
+@media (max-width:700px){
+  .shop .cat{padding:24px 18px 10px}
+  .hero{margin-bottom:64px}
+  .hero-h{font-size:58px}
+  .hero-d{font-size:17px}
+  .shelf{margin-bottom:76px}
+  .shelf-head{grid-template-columns:minmax(0,1fr);margin-bottom:30px}
+  .shelf-n{margin-bottom:8px}
+  .shelf-l{grid-column:1}
+  .tees .shelf-grid{grid-template-columns:minmax(0,1fr);gap:48px}
+  .shelf-grid,.fabrics .shelf-grid{gap:40px 16px}
+  .prods-h,.prod-h{font-size:20px}
+  .tees .prod-h{font-size:25px}
+  .prod-d{font-size:14.5px}
+  .prod-row{flex-wrap:wrap;gap:10px}
+  .shelf-grid:not(.x) .notify{padding:9px 12px;font-size:10px}
+  .feature-txt .prod-h{font-size:27px}
+}
+@media (prefers-reduced-motion:reduce){.prod-pic img{transition:none}.prod:hover .prod-pic img,.feature:hover .prod-pic img{transform:none}}
+/* tee style toggle */
+.style-pic{display:block;width:100%;height:100%}
+.style-pic[hidden]{display:none}
+.style-toggle{display:inline-flex;margin:0 0 14px;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:2px;background:rgba(255,255,255,.35)}
+.style-toggle button{font:600 10.5px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);background:transparent;border:0;border-radius:999px;padding:8px 13px;cursor:pointer;transition:background .2s,color .2s}
+.style-toggle button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.style-toggle button:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+.tee .prod-k{margin-bottom:8px}
