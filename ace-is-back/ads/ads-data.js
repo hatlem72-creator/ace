@@ -11,6 +11,15 @@ window.VINYL_ADS = {
      Facts (artist, title, label, year, track, discogs) are real and checked; the joke is the picture + head + one line of fine print.
      The models are invented, generic music nerds (no real people). color = the accent. */
   records: {
+    "rocket-ride": {
+      artist: "KISS", title: "Alive II", label: "Casablanca", year: 1977, track: "Rocket Ride",
+      discogs: "https://www.discogs.com/search/?q=Kiss+Alive+II&type=master",
+      spin: "https://www.youtube.com/results?search_query=KISS+Rocket+Ride+Alive+II",
+      color: "#2ad4c8", img: "ad-rocket-ride",
+      alt: "A wonky 1970s nerd with a bowl cut and huge glasses sits perfectly calm in the front car of a plunging roller coaster, a portable record player level on his lap, while the riders behind him scream.",
+      head: "Zero skips.",
+      fine: "Keep arms, legs and tonearm inside the car."
+    },
     "love-gun": {
       artist: "KISS", title: "Love Gun", label: "Casablanca", year: 1977, track: "Shock Me",
       discogs: "https://www.discogs.com/master/41815-Kiss-Love-Gun",
