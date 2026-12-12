@@ -17,7 +17,7 @@
         onerror="if(!this.dataset.f){this.dataset.f=1;this.previousElementSibling.remove();this.src='${dir}base.jpg'}"></picture>
       <p class="nomk-say">The face paint and costumes belong to someone with very good lawyers. I like my mailbox empty.</p>
     </figure>
-    <p class="nomk-fine"><b>The masked rocker is an invented stand-in.</b> All makeup, costumes and logos are trademarks of their owners. (The letter is a joke. Nobody sent us one. Let’s keep it that way.) Lover of muzak!</p>
+    <p class="nomk-fine"><b>The masked rocker is an invented stand-in.</b> All makeup, costumes and logos are trademarks of their owners. (The letter is a joke. Nobody sent us one. Let’s keep it that way.)</p>
   </div>
   <p class="nomk-go"><button type="button" class="nomk-skip">On with the story <span>→</span></button></p></div>`;
   track.insertBefore(s, track.firstElementChild);

@@ -47,7 +47,6 @@ const card = (kind, a, meta, actions, label) => `
       ${meta ? `<p class="vad-meta">${meta}</p>` : ''}
       ${actions ? `<p class="vad-act">${actions}</p>` : ''}
       ${a.fine ? `<p class="vad-fine">${esc(a.fine)}</p>` : ''}
-      <p class="vad-payoff">${esc(D.payoff || 'Lover of muzak!')}</p>
     </div>
   </aside>`;
 const record = r => card('rec', r,

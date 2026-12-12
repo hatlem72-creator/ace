@@ -50,9 +50,7 @@ the row removes itself if all its ads are hidden. Random slots on one page never
 9. The coffee ad stays hidden until `BMAC_URL` is set to an https:// link.
 10. **ALL ad text is BOLD WHITE HELVETICA**: `font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700 or 800; color: #fff`,
     for headlines, tags, facts, fine print and buttons (white text, white outlines). The accent colour is only light and glow, never text.
-11. **Every ad signs off with the payoff "Lover of muzak!"** (with a z and the exclamation mark), in bold white Helvetica,
-    as the last line at the bottom of the ad, always in the same place (`payoff` in the data; `.vad-payoff`).
-12. Besides the record ads, every site rotates the **wonky-70s extras** (`extras` in the data, `@extras` in a slot):
+11. Besides the record ads, every site rotates the **wonky-70s extras** (`extras` in the data, `@extras` in a slot):
     "Flip it.", "Rewind with a pencil.", "Suck it, paper.", "Mixtape = love letter.", "Louder.", "Bring a straw.", "Side B is better."
 
 ## Style (cool, not retro)
@@ -62,7 +60,6 @@ No 70s mail-order framing, coupons, halftone or "SEND NO MONEY". The look is a s
 - the 16:9 photo is the ad: premium, moody, cinematic ad photography with one coloured light;
 - headline in bold white Helvetica (800, tight tracking) set over the bottom of the photo, white outlined tag pill top-left;
 - under the photo only: one small facts line, white outlined buttons ("Find this pressing →", "Spin it ▸"), one line of fine print,
-  then the "Lover of muzak!" payoff under a hairline;
 - dark card, 18px radius, hairline border; one accent per ad (`color` → `--ac`) only for the hover glow; slow zoom on hover,
   all motion off for `prefers-reduced-motion`.
 

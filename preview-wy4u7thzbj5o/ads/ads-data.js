@@ -5,8 +5,6 @@ const BMAC_URL = "";
 
 window.VINYL_ADS = {
   bmacUrl: BMAC_URL,
-  /* the payoff line every ad signs off with (house rule: exactly this) */
-  payoff: "Lover of muzak!",
   /* Image first, few words. img = file name in img/ without extension (.webp + .jpg fallback, 960x540).
      Facts (artist, title, label, year, track, discogs) are real and checked; the joke is the picture + head + one line of fine print.
      The models are invented, generic music nerds (no real people). color = the accent. */
@@ -90,7 +88,7 @@ window.VINYL_ADS = {
     head: "Buy vinyl. Anywhere!",
     fine: "Face paint optional. Glitter is forever."
   },
-  /* wonky-70s house ads: no record, just the love of muzak (rotate with the record ads) */
+  /* wonky-70s house ads: no record, just the love of music (rotate with the record ads) */
   extras: {
     "flip": { color: "#ff8a3d", img: "ad-flip", head: "Flip it.", fine: "Side A, then Side B. Not the pan.",
       alt: "A gangly 1970s man with a handlebar moustache and an orange apron flips a vinyl record out of a frying pan like a pancake in an avocado-green kitchen." },
