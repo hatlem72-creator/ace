@@ -42,6 +42,7 @@
       <a href="#how">How it works</a>
       <a href="#inside">Inside</a>
       <a href="#products">Products</a>
+      <a href="#good-word">Good words</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-small btn-teal header-cta" href="#try">Try Day 1 free</a>
@@ -272,6 +273,54 @@
     </div>
   </section>
 
+
+  <!-- ======================= ONE GOOD WORD ======================= -->
+  <section class="section goodword" id="good-word" aria-labelledby="goodword-title">
+    <div class="wrap gw-grid">
+      <div class="gw-copy reveal">
+        <p class="eyebrow">Free · By email</p>
+        <h2 id="goodword-title">One Good Word</h2>
+        <p class="gw-tagline">One kind word in your inbox. A small bright spot among all the noise.</p>
+        <p class="gw-text">No news, no offers, no long reads. Just one positive word, or one short sentence, to lift you a little from all the rubbish that usually fills an inbox.</p>
+
+        <p class="gw-label" id="gw-freq-label">How often?</p>
+        <!-- Placeholder only: this form will connect to an email service (e.g. MailerLite) later. No backend is connected yet. -->
+        <form class="gw-form" action="#" method="post" novalidate data-placeholder-form>
+          <div class="freq" role="radiogroup" aria-labelledby="gw-freq-label">
+            <label class="freq-pill"><input type="radio" name="frequency" value="daily" checked><span>Every day</span></label>
+            <label class="freq-pill"><input type="radio" name="frequency" value="twice-weekly"><span>Twice a week <small>(Mon &amp; Thu)</small></span></label>
+          </div>
+          <div class="gw-row">
+            <label class="sr-only" for="gw-email">Email address</label>
+            <input id="gw-email" name="email" type="email" placeholder="Your email address" autocomplete="email" inputmode="email">
+            <button class="btn btn-teal" type="submit">Send me good words</button>
+          </div>
+          <p class="gw-fine">Free. One word, no spam, unsubscribe anytime.</p>
+          <p class="gw-soon" role="status" aria-live="polite" hidden>Coming soon. Sign-ups for One Good Word aren’t open yet.</p>
+        </form>
+      </div>
+
+      <figure class="mail reveal">
+        <figcaption class="mail-caption">What lands in your inbox</figcaption>
+        <div class="mail-card">
+          <div class="mail-head" aria-hidden="true">
+            <span class="mail-dot"></span><span class="mail-dot"></span><span class="mail-dot"></span>
+            <span class="mail-from">One Good Word</span>
+          </div>
+          <div class="mail-body">
+            <p class="mail-kicker">Today’s good word</p>
+            <p class="mail-word">Enough.</p>
+            <span class="mail-rule" aria-hidden="true"></span>
+            <p class="mail-line">You have already done a lot today. Let that be enough for now.</p>
+          </div>
+          <div class="mail-foot">
+            <img src="logo/wordmark.svg" alt="A Gentle Reset" width="463" height="67" loading="lazy">
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
   <!-- ======================= FAQ ======================= -->
   <section class="section faq" id="faq" aria-labelledby="faq-title">
     <div class="wrap faq-grid">
@@ -312,6 +361,7 @@
       <a href="#inside">Inside</a>
       <a href="#products">Products</a>
       <a href="#try">Try Day 1</a>
+      <a href="#good-word">One Good Word</a>
       <a href="#faq">FAQ</a>
     </nav>
     <p class="footer-fine">© <span id="year">2026</span> A Gentle Reset · A 21-day digital calm journal</p>

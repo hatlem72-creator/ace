@@ -54,6 +54,16 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
+
+  // Placeholder forms (One Good Word, Try Day 1): no backend yet, so never pretend to submit
+  document.querySelectorAll("form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var note = form.querySelector(".gw-soon");
+      if (note) note.hidden = false;
+    });
+  });
+
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
