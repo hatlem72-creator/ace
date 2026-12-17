@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4ebdc">
+<title>My Velvet Soul — 21-Day Calm Journal for Men</title>
+<link rel="icon" href="assets/favicon.svg?v=m1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon-180.png?v=m1">
+<link rel="stylesheet" href="styles.css?v=m1">
+</head>
+<body>
+<div id="app" class="app"></div>
+
+<!-- Settings sheet -->
+<div id="settings" class="sheet-backdrop" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="sheet-head">
+      <h2 id="settings-title">Settings</h2>
+      <button class="icon-btn" id="settings-close" aria-label="Close settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="sheet-note">Your progress, notes and start date are saved on this device only.</p>
+    <p class="sheet-status" id="settings-status"></p>
+    <button class="btn btn-outline" id="restart-btn">Restart journey</button>
+    <div class="confirm" id="restart-confirm" hidden>
+      <p>Start over from Day 1? Your notes and completed days will be cleared.</p>
+      <div class="confirm-row">
+        <button class="btn btn-ghost" id="restart-cancel">Cancel</button>
+        <button class="btn btn-danger" id="restart-yes">Restart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js?v=m1"></script>
+</body>
+</html>
