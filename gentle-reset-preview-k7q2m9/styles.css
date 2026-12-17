@@ -553,3 +553,33 @@ button, input { font: inherit; color: inherit; }
   .gw-row .btn { width: 100%; }
   .mail-card { transform: none; }
 }
+
+/* ---------- narrow phones: keep everything inside the viewport ---------- */
+img, svg, video, picture { max-width: 100%; }
+h1, h2, h3, p, li, figcaption, label, .eyebrow { overflow-wrap: break-word; }
+.mail-word { overflow-wrap: normal; }
+.hero-grid > *, .try-panel > *, .gw-grid > *, .faq-grid > *, .cards > *, .steps > *,
+.try-copy, .gw-copy, .hero-copy, .footer-in > * { min-width: 0; max-width: 100%; }
+.signup, .gw-row, .signup input, .gw-row input { min-width: 0; }
+.signup input, .gw-row input { max-width: 100%; }
+.site-header { width: 100%; max-width: 100%; }
+.header-in { min-width: 0; }
+.logo { min-width: 0; flex: 0 1 auto; }
+.logo img { max-width: 100%; }
+.header-cta { min-width: 0; }
+
+@media (max-width: 420px) {
+  .logo img { width: 186px; height: auto; max-width: 100%; }
+  .header-in { gap: 12px; }
+  .header-cta { flex: 0 0 auto; padding: 0 14px; font-size: 14px; }
+  .try-panel { padding-inline: clamp(18px, 6vw, 28px); }
+  .signup .btn, .gw-row .btn { max-width: 100%; }
+}
+@media (max-width: 360px) {
+  .header-in { gap: 10px; }
+  .header-cta { padding: 0 12px; font-size: 13.5px; }
+  .freq { flex-wrap: wrap; justify-content: center; border-radius: 28px; }
+  /* keep the big sample word on one line even with enlarged text */
+  .mail-body { padding-inline: 14px; }
+}
+html, body { overflow-x: clip; }
