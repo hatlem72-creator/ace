@@ -1,5 +1,5 @@
 /* ==========================================================
-   A Gentle Reset · landing page
+   My Velvet Soul · landing page
    Fonts: Fraunces (soft serif, headlines) + Nunito Sans (body),
    both self-hosted, SIL Open Font License.
    ========================================================== */
@@ -583,3 +583,39 @@ h1, h2, h3, p, li, figcaption, label, .eyebrow { overflow-wrap: break-word; }
   .mail-body { padding-inline: 14px; }
 }
 html, body { overflow-x: clip; }
+
+/* ---------- My Velvet Soul rebrand: deep teal header band ---------- */
+.site-header {
+  background: var(--teal-deep);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-bottom: 1px solid rgba(244, 235, 220, .08);
+}
+.site-header.is-scrolled { border-bottom-color: rgba(244, 235, 220, .12); box-shadow: 0 10px 28px -18px rgba(10, 40, 42, .6); }
+.header-in { height: 88px; }
+.logo img { height: 46px; }
+.site-header .nav a { color: #f1e8d8; }
+.site-header .nav a:hover, .site-header .nav a:focus-visible { color: #f0b56a; }
+.site-header .nav a::after { background: #f0b56a; }
+.header-cta.btn-teal { background: var(--cream); color: var(--teal-deep); box-shadow: 0 8px 20px -12px rgba(0, 0, 0, .5); }
+.header-cta.btn-teal:hover { background: #fffaf0; color: var(--teal-deep); }
+.site-header a:focus-visible, .logo:focus-visible { outline: 2px solid #f0b56a; outline-offset: 4px; border-radius: 6px; }
+.site-footer { background: var(--teal-deep); }
+.logo-footer img { height: 58px; }
+/* sample email card: logo on a deep teal foot */
+.mail-foot { background: var(--teal-deep); padding: 16px 22px; border-top: 0; border-radius: 0 0 17px 17px; }
+.mail-card { overflow: hidden; }
+.mail-foot img { height: 34px; opacity: 1; }
+
+@media (max-width: 760px) {
+  .header-in { height: 74px; }
+  .logo img { height: 40px; }
+}
+@media (max-width: 420px) {
+  .logo img { width: auto; height: 38px; max-width: 100%; }
+  .logo-footer img { height: 52px; }
+}
+@media (max-width: 360px) {
+  .logo img { height: 34px; }
+  .header-cta { min-height: 42px; }
+}

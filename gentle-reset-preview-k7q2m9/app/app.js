@@ -1,4 +1,4 @@
-/* A Gentle Reset — A 21-day digital calm journal */
+/* My Velvet Soul — A 21-day digital calm journal */
 (function () {
   "use strict";
 
@@ -237,7 +237,7 @@
 
   function topbar() {
     return '<header class="topbar">' +
-      '<div class="brand">' + ICON.leaf + '<span>A Gentle Reset</span></div>' +
+      '<div class="brand"><img class="brand-logo" src="assets/myvelvetsoul-logo.svg" alt="My Velvet Soul" width="479" height="120"></div>' +
       '<div class="topbar-right"><span class="days-total">21 days</span>' +
       '<button class="icon-btn" id="settings-open" aria-label="Settings" aria-haspopup="dialog">' + ICON.gear + '</button></div>' +
       '</header>';
@@ -258,7 +258,7 @@
     app.innerHTML =
       '<section class="day-cover' + (animate ? " reveal" : "") + '" data-cover-day="' + n + '" aria-label="Day ' + n + ' cover">' +
         '<div class="cover-top">' +
-          '<img class="wordmark" src="assets/wordmark.svg" alt="A Gentle Reset" width="463" height="67">' +
+          '<img class="wordmark" src="assets/myvelvetsoul-logo.svg" alt="My Velvet Soul" width="479" height="120">' +
           '<p class="cover-appname">A 21-day digital calm journal</p>' +
         '</div>' +
         '<div class="cover-hero">' +
@@ -319,7 +319,7 @@
       '<section class="welcome reveal">' +
       topbar() +
       '<div class="cover-wrap">' + picture("cover", "cover", "Illustration of a woman on a terrace looking out over a coastal town and the sea.", 864, 1152) + '</div>' +
-      '<h1>A Gentle Reset<span>A 21-day digital calm journal</span></h1>' +
+      '<h1 class="welcome-title"><img class="welcome-logo" src="assets/myvelvetsoul-logo.svg" alt="My Velvet Soul" width="479" height="120"><span>A 21-day digital calm journal</span></h1>' +
       '<p class="welcome-intro">One short page a day for 21 days. Read a reflection, try a small practice, and write if you like. A new page opens each morning.</p>' +
       '<button class="btn btn-teal start-btn" id="start-btn">Start my 21 days</button>' +
       '<p class="welcome-foot">Your progress is saved on this device.</p>' +
@@ -543,7 +543,7 @@
       topbar() +
       '<section class="closing' + (animate ? " reveal" : "") + '" aria-label="Closing words">' +
         '<div class="closing-art">' + picture("closing", "closing-img", "A woman in a mustard coat with a camera smiles up at the evening sun.", 864, 1152) + '</div>' +
-        '<img class="wordmark closing-wordmark" src="assets/wordmark.svg" alt="A Gentle Reset" width="463" height="67">' +
+        '<img class="wordmark closing-wordmark" src="assets/myvelvetsoul-logo.svg" alt="My Velvet Soul" width="479" height="120">' +
         '<p class="section-label closing-kicker">Closing words</p>' +
         '<h1 class="closing-title">Well done</h1>' +
         '<p class="closing-text">You have given yourself 21 days of attention.</p>' +

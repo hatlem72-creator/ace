@@ -643,3 +643,37 @@ picture { display: block; }
   margin-top: 26px;
 }
 .closing-actions .btn { width: 100%; }
+
+/* ---------- My Velvet Soul rebrand (logo C on deep teal) ---------- */
+.brand { letter-spacing: 0; text-transform: none; }
+.brand-logo {
+  display: block;
+  height: 40px;
+  width: auto;
+  border-radius: 9px;
+}
+.wordmark {
+  width: min(76vw, 300px);
+  border-radius: 14px;
+}
+.cover-appname { margin-top: 12px; }
+.welcome-logo {
+  display: block;
+  width: min(72vw, 280px);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 14px;
+}
+.welcome h1 span { margin-top: 14px; }
+.closing-wordmark {
+  width: min(66vw, 260px);
+  border-radius: 12px;
+}
+
+@media (max-width: 360px) {
+  .cover-appname { font-size: 12px; letter-spacing: 0.14em; }
+  .welcome h1 span { font-size: 15px; letter-spacing: 0.12em; }
+}
+@media (max-width: 380px) {
+  .brand-logo { height: 34px; }
+}

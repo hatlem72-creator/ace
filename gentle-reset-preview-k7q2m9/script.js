@@ -1,4 +1,4 @@
-/* A Gentle Reset · landing page behaviour */
+/* My Velvet Soul · landing page behaviour */
 (function () {
   "use strict";
   var cfg = window.GR_CONFIG || {};
