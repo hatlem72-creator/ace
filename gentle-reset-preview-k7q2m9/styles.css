@@ -619,3 +619,11 @@ html, body { overflow-x: clip; }
   .logo img { height: 34px; }
   .header-cta { min-height: 42px; }
 }
+
+/* ---------- Dark green brand bands (Gaute: white "velvet" on dark green) ---------- */
+:root { --brand-green: #1d3b2e; --brand-green-soft: #28503c; }
+.site-header { background: var(--brand-green); }
+.site-footer { background: var(--brand-green); }
+.mail-foot { background: var(--brand-green); }
+/* "Peek inside" section: lighter bottle green in the same hue as the header */
+.inside { background: var(--brand-green-soft); }
