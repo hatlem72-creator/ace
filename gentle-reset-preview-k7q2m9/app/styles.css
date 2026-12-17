@@ -644,17 +644,15 @@ picture { display: block; }
 }
 .closing-actions .btn { width: 100%; }
 
-/* ---------- My Velvet Soul rebrand (logo C on deep teal) ---------- */
+/* ---------- My Velvet Soul rebrand (logo C, transparent, on the page cream) ---------- */
 .brand { letter-spacing: 0; text-transform: none; }
 .brand-logo {
   display: block;
   height: 40px;
   width: auto;
-  border-radius: 9px;
 }
 .wordmark {
   width: min(76vw, 300px);
-  border-radius: 14px;
 }
 .cover-appname { margin-top: 12px; }
 .welcome-logo {
@@ -662,12 +660,10 @@ picture { display: block; }
   width: min(72vw, 280px);
   height: auto;
   margin: 0 auto;
-  border-radius: 14px;
 }
 .welcome h1 span { margin-top: 14px; }
 .closing-wordmark {
   width: min(66vw, 260px);
-  border-radius: 12px;
 }
 
 @media (max-width: 360px) {
@@ -678,10 +674,3 @@ picture { display: block; }
   .brand-logo { height: 34px; }
 }
 
-/* ---------- App logo: deep green "velvet", coral "my"/"soul" on a light cream tile ---------- */
-.brand-logo,
-.wordmark,
-.welcome-logo,
-.closing-wordmark {
-  box-shadow: 0 0 0 1px rgba(120, 95, 60, .16), 0 6px 16px -12px rgba(70, 50, 25, .35);
-}
