@@ -677,3 +677,11 @@ picture { display: block; }
 @media (max-width: 380px) {
   .brand-logo { height: 34px; }
 }
+
+/* ---------- App logo: deep green "velvet", coral "my"/"soul" on a light cream tile ---------- */
+.brand-logo,
+.wordmark,
+.welcome-logo,
+.closing-wordmark {
+  box-shadow: 0 0 0 1px rgba(120, 95, 60, .16), 0 6px 16px -12px rgba(70, 50, 25, .35);
+}
