@@ -1,8 +1,8 @@
 (() => {
   const SCENES = {
-    parlour: { name: "The Parlour Boss", colored: "assets/crew1-colored.webp?v=1", line: "assets/crew1-medium-line.webp?v=1" },
-    rooftop: { name: "Midnight Rooftop Crew", colored: "assets/crew2-colored.webp?v=1", line: "assets/crew2-line.webp?v=1" },
-    greenhouse: { name: "Sunday Greenhouse Crew", colored: "assets/crew3-colored.webp?v=1", line: "assets/crew3-line.webp?v=1" },
+    parlour: { name: "The Velvet Parlour", colored: "assets/crew1-colored.webp?v=1", line: "assets/crew1-medium-line.webp?v=1" },
+    rooftop: { name: "Midnight Rooftop", colored: "assets/crew2-colored.webp?v=1", line: "assets/crew2-line.webp?v=1" },
+    greenhouse: { name: "Sunday Greenhouse", colored: "assets/crew3-colored.webp?v=1", line: "assets/crew3-line.webp?v=1" },
   };
 
   const slider = document.getElementById("ba-slider");

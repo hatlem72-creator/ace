@@ -10,22 +10,22 @@
       label: "Medium",
       badgeClass: "badge-medium",
       hint: "Classic line weight · Balanced detail (~5–8 hrs)",
-      shortNote: "Classic adult coloring balance with playful patterns, plants, and cozy fur tufts.",
+      shortNote: "Classic adult coloring balance with playful patterns, plants, and cozy little details.",
     },
     detailed: {
       label: "Detailed",
       badgeClass: "badge-detailed",
       hint: "Fine linework · Intricate patterns (12+ hrs)",
-      shortNote: "Museum-grade fine-line botanicals, patterned textiles, and intricate fur detail.",
+      shortNote: "Museum-grade fine-line botanicals, patterned textiles, and intricate detail.",
     },
   };
 
   const SCENES = {
     parlour: {
-      title: "The Parlour Boss",
-      tagline: "Vintage sofa, potted plants & one unmistakably in-charge centre cat.",
+      title: "The Velvet Parlour",
+      tagline: "Vintage sofa, patterned cushions & leafy potted plants.",
       description:
-        "Our signature three-cat crew holding court on a vintage parlour sofa: one proud boss cat staring straight at the viewer, flanked by two laid-back sidekicks among cushions, books, and houseplants.",
+        "A cosy vintage parlour scene: a plush tufted sofa piled with patterned cushions, leafy houseplants, stacked books, and a fringed rug, full of inviting areas to colour.",
       colored: { webp: "assets/crew1-colored.webp?v=1", jpg: "assets/crew1-colored.jpg?v=1" },
       lineByDiff: {
         bold: { webp: "assets/crew1-bold-line.webp?v=1", jpg: "assets/crew1-bold-line.jpg?v=1" },
@@ -35,10 +35,10 @@
       hasDistinctLinePerDiff: true,
     },
     rooftop: {
-      title: "Midnight Rooftop Crew",
+      title: "Midnight Rooftop",
       tagline: "Brick ledge, crescent moon, string lights & chimney pots.",
       description:
-        "Three charismatic cats perched along a warm brick city rooftop ledge beneath a glowing crescent moon, twinkling stars, terracotta chimney pots, and potted rooftop herbs.",
+        "A warm brick city rooftop ledge beneath a glowing crescent moon, twinkling stars and fluffy clouds, with terracotta chimney pots, string lights, and potted rooftop herbs.",
       colored: { webp: "assets/crew2-colored.webp?v=1", jpg: "assets/crew2-colored.jpg?v=1" },
       lineByDiff: {
         bold: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
@@ -48,10 +48,10 @@
       hasDistinctLinePerDiff: false,
     },
     greenhouse: {
-      title: "Sunday Greenhouse Crew",
-      tagline: "Sunlit glasshouse, monstera leaves, teacups & a basket sidekick.",
+      title: "Sunday Greenhouse",
+      tagline: "Sunlit glasshouse, monstera leaves, teacups & a woven basket.",
       description:
-        "A quiet Sunday morning inside a conservatory greenhouse: our proud boss cat centred on the wooden potting bench, one curious friend sniffing a fern, and a happy third cat tucked inside a woven basket.",
+        "A quiet Sunday morning inside a conservatory greenhouse: big monstera and fern leaves, hanging plants, a wooden potting bench with a teapot and teacups, and a woven basket.",
       colored: { webp: "assets/crew3-colored.webp?v=1", jpg: "assets/crew3-colored.jpg?v=1" },
       lineByDiff: {
         bold: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
@@ -121,7 +121,7 @@
               </button>
             </div>
             <div class="card-body">
-              <span class="card-scene">Cat Crew Poster &middot; ${meta.label}</span>
+              <span class="card-scene">Colourish Poster &middot; ${meta.label}</span>
               <h3 class="card-title">${scene.title}</h3>
               <p class="card-summary">${scene.tagline}</p>
               <div class="card-footer">
@@ -217,7 +217,7 @@
       modalCaption.textContent = "Colored inspiration — finished with colored pencils and alcohol markers.";
     } else {
       modalImage.src = SCALE_PHOTO.webp;
-      modalImage.alt = "In-progress A2 poster-size cat crew coloring page spread flat on a wooden dining table";
+      modalImage.alt = "In-progress A2 poster-size coloring page spread flat on a wooden dining table";
       modalCaption.textContent = "Real A2 / 18×24″ tabletop scale — plenty of room for slow, relaxing evenings.";
     }
 
