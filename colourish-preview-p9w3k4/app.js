@@ -339,7 +339,7 @@
   document.querySelectorAll(".supply-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const name = btn.dataset.supply.replace(/&amp;/g, "&");
-      supplyNoteText.textContent = "Our recommended pick for " + name + " will link to partner and affiliate stores (Amazon, Temu, and art-supply partners) once Colourish launches. No links are connected yet.";
+      supplyNoteText.textContent = "Our recommended pick for " + name + " will link to partner and affiliate stores (Amazon, Temu, and art-supply partners) once Opuslento launches. No links are connected yet.";
       supplyNote.hidden = false;
       supplyNote.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });

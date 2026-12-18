@@ -1629,3 +1629,23 @@ h3 {
 }
 .modal-view-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 680px) { .modal-view-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Opuslento wordmark (Option 01: Cormorant Garamond roman + forest italic) */
+.opus-wordmark {
+  display: inline-block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.15rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  color: var(--ink, #1c1b1a);
+  text-align: center;
+}
+.opus-wordmark em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--forest, #1e4d45);
+}
+.site-footer .opus-wordmark {
+  font-size: 1.85rem;
+}
