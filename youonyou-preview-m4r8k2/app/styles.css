@@ -6,16 +6,16 @@
 }
 
 :root {
-  --cream: #e5ceb6;
+  --cream: #f4ebdc;
   --teal: #b83b1a;
   --teal-deep: #171719;
   --ink: #1f1f22;
   --coral: #b83b1a;
   --muted: #66594c;
-  --beige: #d9c0a6;
-  --card: #f2e5d5;
-  --card-line: #d4bca3;
-  --pill: #d3b89c;
+  --beige: #e9ddc7;
+  --card: #efe4d2;
+  --card-line: #e6d9c3;
+  --pill: #e2d6c2;
   --side: 22px;
 }
 
@@ -229,7 +229,7 @@ picture { display: block; }
 .breath-text {
   position: absolute; inset: 0;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  color: #e5ceb6;
+  color: #f4ebdc;
   text-align: center;
   pointer-events: none;
 }
@@ -293,7 +293,7 @@ picture { display: block; }
   display: inline-flex; align-items: center; justify-content: center;
   transition: background .25s, border-color .25s;
 }
-.done-btn .check svg { width: 14px; height: 14px; fill: none; stroke: #e5ceb6; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+.done-btn .check svg { width: 14px; height: 14px; fill: none; stroke: #f4ebdc; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
 .done-btn.is-done { background: var(--teal); color: #faf3ea; }
 .done-btn.is-done .check { background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.5); }
 .done-btn.is-done .check svg { opacity: 1; }
@@ -558,7 +558,7 @@ picture { display: block; }
   font-size: 24px;
   letter-spacing: 0.02em;
   line-height: 1;
-  color: #e5ceb6;
+  color: #f4ebdc;
   font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 40;
 }
 .swipe-hint {
