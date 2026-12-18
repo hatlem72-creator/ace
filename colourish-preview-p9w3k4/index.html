@@ -10,24 +10,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body class="page-home">
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html?v=6" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
+      <a href="index.html?v=7" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="index.html?v=6#why" aria-current="page">Why?</a>
+        <a href="index.html?v=7#why" aria-current="page">Why?</a>
         <div class="nav-shop">
-          <a href="shop.html?v=6" class="nav-shop-link">Shop</a>
+          <a href="shop.html?v=7" class="nav-shop-link">Shop</a>
           <button type="button" class="nav-shop-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="shop-submenu" aria-label="Show shop categories"><svg viewBox="0 0 12 8" width="10" height="7" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <div class="shop-submenu" id="shop-submenu">
-            <a href="shop.html?v=6#line-art">Line Art</a>
-            <a href="shop.html?v=6#supplies">Supplies</a>
-            <a href="shop.html?v=6#posters">Posters (Printed)</a>
+            <a href="shop.html?v=7#line-art">Line Art</a>
+            <a href="shop.html?v=7#supplies">Supplies</a>
+            <a href="shop.html?v=7#posters">Posters (Printed)</a>
           </div>
         </div>
-        <a href="faq.html?v=6">FAQ</a>
+        <a href="faq.html?v=7">FAQ</a>
       </nav>
     </div>
   </header>
@@ -46,7 +46,7 @@
       <div class="container home-hero-copy">
         <h1>Put the phone down.<br /><span class="headline-accent">Colour something worth keeping.</span></h1>
         <div class="home-hero-actions">
-          <a href="shop.html?v=6" class="btn btn-primary btn-lg">Shop</a>
+          <a href="shop.html?v=7" class="btn btn-primary btn-lg">Shop</a>
         </div>
       </div>
     </section>
@@ -91,43 +91,46 @@
           <button type="button" class="scene-tab" data-scene="greenhouse" role="tab" aria-selected="false">Sunday Greenhouse</button>
         </div>
 
-        <div class="ba-slider" id="ba-slider">
-          <img id="ba-colored" class="ba-img" src="assets/crew1-colored.webp?v=1" alt="The Velvet Parlour colouring poster fully coloured in warm ochre, terracotta, sage and cream tones" draggable="false" />
-          <img id="ba-line" class="ba-img ba-line" src="assets/crew1-medium-line.webp?v=1" alt="The Velvet Parlour blank black-and-white line art colouring poster" draggable="false" />
-          <span class="ba-label ba-label-left">Blank Line Art</span>
-          <span class="ba-label ba-label-right">Finished Colour</span>
-          <div class="ba-divider" id="ba-divider" aria-hidden="true">
-            <span class="ba-handle">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-5 6 5 6" /><path d="M15 6l5 6-5 6" /></svg>
-            </span>
-          </div>
-          <input id="ba-range" class="ba-range" type="range" min="0" max="100" value="50" step="0.1" aria-label="Drag to reveal the coloured poster" />
+        <div class="cmp" id="cmp">
+          <img id="cmp-acrylic" class="cmp-img" src="assets/crew1-acrylic.webp?v=7" alt="The Velvet Parlour poster hand-painted with acrylic paint" draggable="false" />
+          <img id="cmp-pencil" class="cmp-img cmp-pencil" src="assets/crew1-pencil.webp?v=7" alt="The Velvet Parlour poster hand-coloured with coloured pencils" draggable="false" />
+          <img id="cmp-line" class="cmp-img cmp-line" src="assets/crew1-medium-line.webp?v=7" alt="The Velvet Parlour blank black-and-white line art colouring poster" draggable="false" />
+
+          <span class="cmp-label cmp-label-line" id="cmp-label-line">Blank Line Art</span>
+          <span class="cmp-label cmp-label-pencil" id="cmp-label-pencil">Coloured Pencil</span>
+          <span class="cmp-label cmp-label-acrylic" id="cmp-label-acrylic">Acrylic</span>
+
+          <div class="cmp-vdiv" id="cmp-vdiv" aria-hidden="true"></div>
+          <div class="cmp-hdiv" id="cmp-hdiv" aria-hidden="true"></div>
+          <button type="button" class="cmp-handle" id="cmp-handle" role="slider" aria-label="Comparison handle: left and right arrows switch line art and colour, up and down arrows switch coloured pencil and acrylic" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg>
+          </button>
         </div>
-        <p class="ba-hint">Drag anywhere on the poster &larr; &rarr;</p>
+        <p class="ba-hint">Drag &harr; for Line Art vs Colour &middot; &updownarrow; for Pencil vs Acrylic</p>
       </div>
     </section>
 
     <section class="pace-section">
       <div class="container pace-inner">
         <p class="pace-copy">Pick your pace &mdash; <strong>Bold &amp; Easy</strong> for a single relaxed evening, <strong>Medium</strong> for a weekend, or <strong>Detailed</strong> to get lost in for a week.</p>
-        <a href="shop.html?v=6" class="btn btn-primary btn-lg">Go to Shop</a>
+        <a href="shop.html?v=7" class="btn btn-primary btn-lg">Go to Shop</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a href="index.html?v=6" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
+      <a href="index.html?v=7" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
       <div class="footer-links">
-        <a href="index.html?v=6#why">Why?</a>
-        <a href="shop.html?v=6">Shop</a>
-        <a href="faq.html?v=6">FAQ</a>
+        <a href="index.html?v=7#why">Why?</a>
+        <a href="shop.html?v=7">Shop</a>
+        <a href="faq.html?v=7">FAQ</a>
       </div>
       <p class="footer-note">Original poster-size colouring pages for grown-ups.</p>
     </div>
   </footer>
 
-  <script src="home.js?v=6"></script>
-  <script src="nav.js?v=6"></script>
+  <script src="home.js?v=7"></script>
+  <script src="nav.js?v=7"></script>
 </body>
 </html>

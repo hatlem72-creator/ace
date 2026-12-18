@@ -27,7 +27,8 @@
       tagline: "Vintage sofa, patterned cushions & leafy potted plants.",
       description:
         "A cosy vintage parlour scene: a plush tufted sofa piled with patterned cushions, leafy houseplants, stacked books, and a fringed rug, full of inviting areas to colour.",
-      colored: { webp: "assets/crew1-colored.webp?v=1", jpg: "assets/crew1-colored.jpg?v=1" },
+      colored: { webp: "assets/crew1-pencil.webp?v=7", jpg: "assets/crew1-pencil.jpg?v=7" },
+      acrylic: { webp: "assets/crew1-acrylic.webp?v=7", jpg: "assets/crew1-acrylic.jpg?v=7" },
       lineByDiff: {
         bold: { webp: "assets/crew1-bold-line.webp?v=1", jpg: "assets/crew1-bold-line.jpg?v=1" },
         medium: { webp: "assets/crew1-medium-line.webp?v=1", jpg: "assets/crew1-medium-line.jpg?v=1" },
@@ -40,7 +41,8 @@
       tagline: "Brick ledge, crescent moon, string lights & chimney pots.",
       description:
         "A warm brick city rooftop ledge beneath a glowing crescent moon, twinkling stars and fluffy clouds, with terracotta chimney pots, string lights, and potted rooftop herbs.",
-      colored: { webp: "assets/crew2-colored.webp?v=1", jpg: "assets/crew2-colored.jpg?v=1" },
+      colored: { webp: "assets/crew2-pencil.webp?v=7", jpg: "assets/crew2-pencil.jpg?v=7" },
+      acrylic: { webp: "assets/crew2-acrylic.webp?v=7", jpg: "assets/crew2-acrylic.jpg?v=7" },
       lineByDiff: {
         bold: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
         medium: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
@@ -53,7 +55,8 @@
       tagline: "Sunlit glasshouse, monstera leaves, teacups & a woven basket.",
       description:
         "A quiet Sunday morning inside a conservatory greenhouse: big monstera and fern leaves, hanging plants, a wooden potting bench with a teapot and teacups, and a woven basket.",
-      colored: { webp: "assets/crew3-colored.webp?v=1", jpg: "assets/crew3-colored.jpg?v=1" },
+      colored: { webp: "assets/crew3-pencil.webp?v=7", jpg: "assets/crew3-pencil.jpg?v=7" },
+      acrylic: { webp: "assets/crew3-acrylic.webp?v=7", jpg: "assets/crew3-acrylic.jpg?v=7" },
       lineByDiff: {
         bold: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
         medium: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
@@ -105,7 +108,7 @@
         const imgAsset = mode === "colored" ? scene.colored : scene.lineByDiff[item.diff];
         const altText =
           mode === "colored"
-            ? scene.title + " (" + meta.label + ") finished colored example"
+            ? scene.title + " (" + meta.label + ") hand-coloured pencil example"
             : scene.title + " (" + meta.label + ") black-and-white line art coloring poster";
         const price = isPdf
           ? '<strong>$10 Digital Line Art</strong><span>Printable PDF &middot; A2 &amp; A3</span>'
@@ -117,7 +120,7 @@
                 '<span class="badge ' + meta.badgeClass + '">' + meta.label + '</span>' +
                 '<div class="mode-toggle" role="group" aria-label="Toggle line art or colored example">' +
                   '<button type="button" class="mode-btn ' + (mode === "line" ? "is-active" : "") + '" data-card-mode="line" data-key="' + key + '">Line Art</button>' +
-                  '<button type="button" class="mode-btn ' + (mode === "colored" ? "is-active" : "") + '" data-card-mode="colored" data-key="' + key + '">Colored</button>' +
+                  '<button type="button" class="mode-btn ' + (mode === "colored" ? "is-active" : "") + '" data-card-mode="colored" data-key="' + key + '">Pencil</button>' +
                 '</div>' +
               '</div>' +
               '<button type="button" class="card-art-trigger" data-open-modal="' + item.id + '" data-cat="' + cat + '" aria-label="Inspect ' + scene.title + ' in ' + meta.label + '">' +
@@ -240,8 +243,12 @@
         : "Showing blank line art preview (" + meta.label + " edition line weight prepared for final print file).";
     } else if (modalState.view === "colored") {
       modalImage.src = scene.colored.webp;
-      modalImage.alt = scene.title + " finished colored inspiration";
-      modalCaption.textContent = "Colored inspiration, finished with colored pencils and alcohol markers.";
+      modalImage.alt = scene.title + " hand-coloured with coloured pencils";
+      modalCaption.textContent = "Coloured pencil example, coloured by hand on 200 gsm uncoated matte paper.";
+    } else if (modalState.view === "acrylic") {
+      modalImage.src = scene.acrylic.webp;
+      modalImage.alt = scene.title + " hand-painted with acrylic paint";
+      modalCaption.textContent = "Acrylic example, painted by hand with acrylic paint and acrylic markers.";
     } else {
       modalImage.src = SCALE_PHOTO.webp;
       modalImage.alt = "In-progress A2 poster-size coloring page spread flat on a wooden dining table";
