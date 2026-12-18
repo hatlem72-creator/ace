@@ -1,0 +1,302 @@
+(() => {
+  const DIFF_META = {
+    bold: {
+      label: "Bold & Easy",
+      badgeClass: "badge-bold",
+      hint: "Thick lines · Large open shapes (~2–4 hrs)",
+      shortNote: "Extra-thick outlines with large open areas for relaxing marker or pencil sessions.",
+    },
+    medium: {
+      label: "Medium",
+      badgeClass: "badge-medium",
+      hint: "Classic line weight · Balanced detail (~5–8 hrs)",
+      shortNote: "Classic adult coloring balance with playful patterns, plants, and cozy fur tufts.",
+    },
+    detailed: {
+      label: "Detailed",
+      badgeClass: "badge-detailed",
+      hint: "Fine linework · Intricate patterns (12+ hrs)",
+      shortNote: "Museum-grade fine-line botanicals, patterned textiles, and intricate fur detail.",
+    },
+  };
+
+  const SCENES = {
+    parlour: {
+      title: "The Parlour Boss",
+      tagline: "Vintage sofa, potted plants & one unmistakably in-charge centre cat.",
+      description:
+        "Our signature three-cat crew holding court on a vintage parlour sofa: one proud boss cat staring straight at the viewer, flanked by two laid-back sidekicks among cushions, books, and houseplants.",
+      colored: { webp: "assets/crew1-colored.webp?v=1", jpg: "assets/crew1-colored.jpg?v=1" },
+      lineByDiff: {
+        bold: { webp: "assets/crew1-bold-line.webp?v=1", jpg: "assets/crew1-bold-line.jpg?v=1" },
+        medium: { webp: "assets/crew1-medium-line.webp?v=1", jpg: "assets/crew1-medium-line.jpg?v=1" },
+        detailed: { webp: "assets/crew1-detailed-line.webp?v=1", jpg: "assets/crew1-detailed-line.jpg?v=1" },
+      },
+      hasDistinctLinePerDiff: true,
+    },
+    rooftop: {
+      title: "Midnight Rooftop Crew",
+      tagline: "Brick ledge, crescent moon, string lights & chimney pots.",
+      description:
+        "Three charismatic cats perched along a warm brick city rooftop ledge beneath a glowing crescent moon, twinkling stars, terracotta chimney pots, and potted rooftop herbs.",
+      colored: { webp: "assets/crew2-colored.webp?v=1", jpg: "assets/crew2-colored.jpg?v=1" },
+      lineByDiff: {
+        bold: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
+        medium: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
+        detailed: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
+      },
+      hasDistinctLinePerDiff: false,
+    },
+    greenhouse: {
+      title: "Sunday Greenhouse Crew",
+      tagline: "Sunlit glasshouse, monstera leaves, teacups & a basket sidekick.",
+      description:
+        "A quiet Sunday morning inside a conservatory greenhouse: our proud boss cat centred on the wooden potting bench, one curious friend sniffing a fern, and a happy third cat tucked inside a woven basket.",
+      colored: { webp: "assets/crew3-colored.webp?v=1", jpg: "assets/crew3-colored.jpg?v=1" },
+      lineByDiff: {
+        bold: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
+        medium: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
+        detailed: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
+      },
+      hasDistinctLinePerDiff: false,
+    },
+  };
+
+  // Ordered so the first row in "All" shows all 3 scenes & all 3 difficulty levels
+  const PRODUCTS = [
+    { id: "parlour-bold", sceneKey: "parlour", diff: "bold" },
+    { id: "rooftop-medium", sceneKey: "rooftop", diff: "medium" },
+    { id: "greenhouse-detailed", sceneKey: "greenhouse", diff: "detailed" },
+    { id: "parlour-medium", sceneKey: "parlour", diff: "medium" },
+    { id: "rooftop-bold", sceneKey: "rooftop", diff: "bold" },
+    { id: "greenhouse-medium", sceneKey: "greenhouse", diff: "medium" },
+    { id: "parlour-detailed", sceneKey: "parlour", diff: "detailed" },
+    { id: "rooftop-detailed", sceneKey: "rooftop", diff: "detailed" },
+    { id: "greenhouse-bold", sceneKey: "greenhouse", diff: "bold" },
+  ];
+
+  const SCALE_PHOTO = {
+    webp: "assets/hero-coloring-lifestyle.webp?v=1",
+    jpg: "assets/hero-coloring-lifestyle.jpg?v=1",
+  };
+
+  let activeFilter = "all";
+  let cardViewState = {}; // id -> "line" | "colored"
+
+  const gridEl = document.getElementById("catalog-grid");
+  const filterButtons = Array.from(document.querySelectorAll(".filter-pill"));
+
+  function renderCatalog() {
+    const visible =
+      activeFilter === "all"
+        ? PRODUCTS
+        : PRODUCTS.filter((item) => item.diff === activeFilter);
+
+    gridEl.innerHTML = visible
+      .map((item) => {
+        const scene = SCENES[item.sceneKey];
+        const meta = DIFF_META[item.diff];
+        const mode = cardViewState[item.id] || "line";
+        const imgAsset = mode === "colored" ? scene.colored : scene.lineByDiff[item.diff];
+        const altText =
+          mode === "colored"
+            ? `${scene.title} (${meta.label}) finished colored example`
+            : `${scene.title} (${meta.label}) black-and-white line art coloring poster`;
+
+        return `
+          <article class="product-card" data-product-id="${item.id}">
+            <div class="card-art-stage">
+              <div class="card-top-bar">
+                <span class="badge ${meta.badgeClass}">${meta.label}</span>
+                <div class="mode-toggle" role="group" aria-label="Toggle line art or colored example">
+                  <button type="button" class="mode-btn ${mode === "line" ? "is-active" : ""}" data-card-mode="line" data-id="${item.id}">Line Art</button>
+                  <button type="button" class="mode-btn ${mode === "colored" ? "is-active" : ""}" data-card-mode="colored" data-id="${item.id}">Colored</button>
+                </div>
+              </div>
+              <button type="button" class="card-art-trigger" data-open-modal="${item.id}" aria-label="Inspect ${scene.title} in ${meta.label}">
+                <picture>
+                  <source srcset="${imgAsset.webp}" type="image/webp" />
+                  <img src="${imgAsset.jpg}" alt="${altText}" width="864" height="1152" loading="lazy" />
+                </picture>
+              </button>
+            </div>
+            <div class="card-body">
+              <span class="card-scene">Cat Crew Poster &middot; ${meta.label}</span>
+              <h3 class="card-title">${scene.title}</h3>
+              <p class="card-summary">${scene.tagline}</p>
+              <div class="card-footer">
+                <div class="card-price">
+                  <strong>$29 Poster</strong>
+                  <span>or $10 Printable PDF</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-open-modal="${item.id}">
+                  Inspect Poster
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function setFilter(nextFilter) {
+    activeFilter = nextFilter;
+    filterButtons.forEach((btn) => {
+      const isMatch = btn.dataset.filter === nextFilter;
+      btn.classList.toggle("is-active", isMatch);
+      btn.setAttribute("aria-selected", String(isMatch));
+    });
+    renderCatalog();
+  }
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener("click", () => setFilter(btn.dataset.filter));
+  });
+
+  document.querySelectorAll("[data-filter-jump]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      setFilter(btn.dataset.filterJump);
+      document.getElementById("posters").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+
+  // Modal state & elements
+  const modalBackdrop = document.getElementById("product-modal");
+  const modalCloseBtn = document.getElementById("modal-close");
+  const modalImage = document.getElementById("modal-image");
+  const modalCaption = document.getElementById("modal-media-caption");
+  const modalBadge = document.getElementById("modal-badge");
+  const modalTitle = document.getElementById("modal-title");
+  const modalDesc = document.getElementById("modal-desc");
+  const modalDiffHint = document.getElementById("modal-diff-hint");
+  const modalAddBtn = document.getElementById("modal-add-btn");
+  const previewNotice = document.getElementById("preview-notice");
+  const noticeDismiss = document.getElementById("notice-dismiss");
+  const viewTabs = Array.from(document.querySelectorAll(".view-tab"));
+  const diffChoices = Array.from(document.querySelectorAll(".diff-choice"));
+  const formatRadios = Array.from(document.querySelectorAll('input[name="poster-format"]'));
+
+  let modalState = {
+    sceneKey: "parlour",
+    diff: "bold",
+    view: "line",
+    price: 29,
+  };
+
+  function updateModalUI() {
+    const scene = SCENES[modalState.sceneKey];
+    const meta = DIFF_META[modalState.diff];
+
+    modalTitle.textContent = scene.title;
+    modalDesc.textContent = `${scene.description} ${meta.shortNote}`;
+    modalBadge.textContent = meta.label;
+    modalBadge.className = `badge ${meta.badgeClass}`;
+    modalDiffHint.textContent = meta.hint;
+
+    diffChoices.forEach((btn) => {
+      btn.classList.toggle("is-active", btn.dataset.diff === modalState.diff);
+    });
+
+    viewTabs.forEach((tab) => {
+      const isMatch = tab.dataset.view === modalState.view;
+      tab.classList.toggle("is-active", isMatch);
+      tab.setAttribute("aria-selected", String(isMatch));
+    });
+
+    if (modalState.view === "line") {
+      const asset = scene.lineByDiff[modalState.diff];
+      modalImage.src = asset.webp;
+      modalImage.alt = `${scene.title} ${meta.label} blank line art poster`;
+      modalCaption.textContent = scene.hasDistinctLinePerDiff
+        ? `Showing ${meta.label} blank line art (live preview updates when you switch difficulty).`
+        : `Showing blank line art preview (${meta.label} edition line weight prepared for final print file).`;
+    } else if (modalState.view === "colored") {
+      modalImage.src = scene.colored.webp;
+      modalImage.alt = `${scene.title} finished colored inspiration`;
+      modalCaption.textContent = "Colored inspiration — finished with colored pencils and alcohol markers.";
+    } else {
+      modalImage.src = SCALE_PHOTO.webp;
+      modalImage.alt = "In-progress A2 poster-size cat crew coloring page spread flat on a wooden dining table";
+      modalCaption.textContent = "Real A2 / 18×24″ tabletop scale — plenty of room for slow, relaxing evenings.";
+    }
+
+    modalAddBtn.textContent = `Add to Bag — $${modalState.price}`;
+  }
+
+  function openModal(productId) {
+    const product = PRODUCTS.find((p) => p.id === productId) || PRODUCTS[0];
+    modalState.sceneKey = product.sceneKey;
+    modalState.diff = product.diff;
+    modalState.view = cardViewState[product.id] === "colored" ? "colored" : "line";
+    previewNotice.hidden = true;
+    updateModalUI();
+    modalBackdrop.hidden = false;
+    document.body.classList.add("modal-open");
+    modalCloseBtn.focus();
+  }
+
+  function closeModal() {
+    modalBackdrop.hidden = true;
+    document.body.classList.remove("modal-open");
+  }
+
+  document.addEventListener("click", (e) => {
+    const modeBtn = e.target.closest("[data-card-mode]");
+    if (modeBtn) {
+      cardViewState[modeBtn.dataset.id] = modeBtn.dataset.cardMode;
+      renderCatalog();
+      return;
+    }
+
+    const openTrigger = e.target.closest("[data-open-modal]");
+    if (openTrigger) {
+      openModal(openTrigger.dataset.openModal);
+    }
+  });
+
+  viewTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      modalState.view = tab.dataset.view;
+      updateModalUI();
+    });
+  });
+
+  diffChoices.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      modalState.diff = btn.dataset.diff;
+      if (modalState.view === "scale") modalState.view = "line";
+      updateModalUI();
+    });
+  });
+
+  formatRadios.forEach((radio) => {
+    radio.addEventListener("change", () => {
+      modalState.price = Number(radio.dataset.price);
+      formatRadios.forEach((r) => {
+        r.closest(".format-option").classList.toggle("is-selected", r.checked);
+      });
+      updateModalUI();
+    });
+  });
+
+  modalAddBtn.addEventListener("click", () => {
+    previewNotice.hidden = false;
+    previewNotice.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+
+  noticeDismiss.addEventListener("click", () => {
+    previewNotice.hidden = true;
+  });
+
+  modalCloseBtn.addEventListener("click", closeModal);
+  modalBackdrop.addEventListener("click", (e) => {
+    if (e.target === modalBackdrop) closeModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modalBackdrop.hidden) closeModal();
+  });
+
+  renderCatalog();
+})();
