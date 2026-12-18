@@ -1,4 +1,5 @@
 (() => {
+  if (!document.getElementById("grid-lineart")) return;
   const DIFF_META = {
     bold: {
       label: "Bold & Easy",
@@ -80,88 +81,110 @@
     jpg: "assets/hero-coloring-lifestyle.jpg?v=1",
   };
 
-  let activeFilter = "all";
-  let cardViewState = {}; // id -> "line" | "colored"
 
-  const gridEl = document.getElementById("catalog-grid");
+  const CATS = {
+    lineart: { grid: document.getElementById("grid-lineart"), kind: "Line Art PDF" },
+    printed: { grid: document.getElementById("grid-printed"), kind: "Printed Poster" },
+  };
+  const filters = { lineart: "all", printed: "all" };
+  const cardViewState = {};
+
   const filterButtons = Array.from(document.querySelectorAll(".filter-pill"));
 
-  function renderCatalog() {
-    const visible =
-      activeFilter === "all"
-        ? PRODUCTS
-        : PRODUCTS.filter((item) => item.diff === activeFilter);
+  function renderCatalog(cat) {
+    const f = filters[cat];
+    const visible = f === "all" ? PRODUCTS : PRODUCTS.filter((item) => item.diff === f);
+    const isPdf = cat === "lineart";
 
-    gridEl.innerHTML = visible
+    CATS[cat].grid.innerHTML = visible
       .map((item) => {
         const scene = SCENES[item.sceneKey];
         const meta = DIFF_META[item.diff];
-        const mode = cardViewState[item.id] || "line";
+        const key = cat + ":" + item.id;
+        const mode = cardViewState[key] || "line";
         const imgAsset = mode === "colored" ? scene.colored : scene.lineByDiff[item.diff];
         const altText =
           mode === "colored"
-            ? `${scene.title} (${meta.label}) finished colored example`
-            : `${scene.title} (${meta.label}) black-and-white line art coloring poster`;
+            ? scene.title + " (" + meta.label + ") finished colored example"
+            : scene.title + " (" + meta.label + ") black-and-white line art coloring poster";
+        const price = isPdf
+          ? '<strong>$10 Digital Line Art</strong><span>Printable PDF &middot; A2 &amp; A3</span>'
+          : '<strong>$29 Printed Poster</strong><span>A2 / 18&times;24&Prime; &middot; 24&times;36&Prime; $39</span>';
 
-        return `
-          <article class="product-card" data-product-id="${item.id}">
-            <div class="card-art-stage">
-              <div class="card-top-bar">
-                <span class="badge ${meta.badgeClass}">${meta.label}</span>
-                <div class="mode-toggle" role="group" aria-label="Toggle line art or colored example">
-                  <button type="button" class="mode-btn ${mode === "line" ? "is-active" : ""}" data-card-mode="line" data-id="${item.id}">Line Art</button>
-                  <button type="button" class="mode-btn ${mode === "colored" ? "is-active" : ""}" data-card-mode="colored" data-id="${item.id}">Colored</button>
-                </div>
-              </div>
-              <button type="button" class="card-art-trigger" data-open-modal="${item.id}" aria-label="Inspect ${scene.title} in ${meta.label}">
-                <picture>
-                  <source srcset="${imgAsset.webp}" type="image/webp" />
-                  <img src="${imgAsset.jpg}" alt="${altText}" width="864" height="1152" loading="lazy" />
-                </picture>
-              </button>
-            </div>
-            <div class="card-body">
-              <span class="card-scene">Colourish Poster &middot; ${meta.label}</span>
-              <h3 class="card-title">${scene.title}</h3>
-              <p class="card-summary">${scene.tagline}</p>
-              <div class="card-footer">
-                <div class="card-price">
-                  <strong>$29 Poster</strong>
-                  <span>or $10 Printable PDF</span>
-                </div>
-                <button type="button" class="btn btn-outline btn-sm" data-open-modal="${item.id}">
-                  Inspect Poster
-                </button>
-              </div>
-            </div>
-          </article>
-        `;
+        return '<article class="product-card" data-product-id="' + item.id + '">' +
+            '<div class="card-art-stage">' +
+              '<div class="card-top-bar">' +
+                '<span class="badge ' + meta.badgeClass + '">' + meta.label + '</span>' +
+                '<div class="mode-toggle" role="group" aria-label="Toggle line art or colored example">' +
+                  '<button type="button" class="mode-btn ' + (mode === "line" ? "is-active" : "") + '" data-card-mode="line" data-key="' + key + '">Line Art</button>' +
+                  '<button type="button" class="mode-btn ' + (mode === "colored" ? "is-active" : "") + '" data-card-mode="colored" data-key="' + key + '">Colored</button>' +
+                '</div>' +
+              '</div>' +
+              '<button type="button" class="card-art-trigger" data-open-modal="' + item.id + '" data-cat="' + cat + '" aria-label="Inspect ' + scene.title + ' in ' + meta.label + '">' +
+                '<picture>' +
+                  '<source srcset="' + imgAsset.webp + '" type="image/webp" />' +
+                  '<img src="' + imgAsset.jpg + '" alt="' + altText + '" width="864" height="1152" loading="lazy" />' +
+                '</picture>' +
+              '</button>' +
+            '</div>' +
+            '<div class="card-body">' +
+              '<span class="card-scene">' + CATS[cat].kind + ' &middot; ' + meta.label + '</span>' +
+              '<h3 class="card-title">' + scene.title + '</h3>' +
+              '<p class="card-summary">' + scene.tagline + '</p>' +
+              '<div class="card-footer">' +
+                '<div class="card-price">' + price + '</div>' +
+                '<button type="button" class="btn btn-outline btn-sm" data-open-modal="' + item.id + '" data-cat="' + cat + '">Inspect</button>' +
+              '</div>' +
+            '</div>' +
+          '</article>';
       })
       .join("");
   }
 
-  function setFilter(nextFilter) {
-    activeFilter = nextFilter;
-    filterButtons.forEach((btn) => {
-      const isMatch = btn.dataset.filter === nextFilter;
-      btn.classList.toggle("is-active", isMatch);
-      btn.setAttribute("aria-selected", String(isMatch));
-    });
-    renderCatalog();
+  function setFilter(cat, nextFilter) {
+    filters[cat] = nextFilter;
+    filterButtons
+      .filter((btn) => btn.dataset.cat === cat)
+      .forEach((btn) => {
+        btn.classList.toggle("is-active", btn.dataset.filter === nextFilter);
+      });
+    renderCatalog(cat);
   }
 
   filterButtons.forEach((btn) => {
-    btn.addEventListener("click", () => setFilter(btn.dataset.filter));
+    btn.addEventListener("click", () => setFilter(btn.dataset.cat, btn.dataset.filter));
   });
 
-  document.querySelectorAll("[data-filter-jump]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      setFilter(btn.dataset.filterJump);
-      document.getElementById("posters").scrollIntoView({ behavior: "smooth" });
+  const catTabs = Array.from(document.querySelectorAll("[data-cat-tab]"));
+  const panels = { "line-art": document.getElementById("line-art"), supplies: document.getElementById("supplies"), posters: document.getElementById("posters") };
+
+  function activateCategory(hash, scroll) {
+    const key = panels[hash] ? hash : "line-art";
+    catTabs.forEach((t) => {
+      const on = t.dataset.catTab === key;
+      t.classList.toggle("is-active", on);
+      t.setAttribute("aria-selected", String(on));
+    });
+    Object.entries(panels).forEach(([k, p]) => { p.hidden = k !== key; });
+    if (scroll) {
+      const bar = document.querySelector(".cat-tabs");
+      if (bar) bar.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  catTabs.forEach((t) => {
+    t.addEventListener("click", () => {
+      const key = t.dataset.catTab;
+      history.replaceState(null, "", "#" + key);
+      activateCategory(key, false);
     });
   });
+  window.addEventListener("hashchange", () => activateCategory(location.hash.replace("#", ""), true));
+  activateCategory(location.hash.replace("#", ""), false);
+  if (location.hash) {
+    window.addEventListener("load", () => activateCategory(location.hash.replace("#", ""), true));
+  }
 
-  // Modal state & elements
   const modalBackdrop = document.getElementById("product-modal");
   const modalCloseBtn = document.getElementById("modal-close");
   const modalImage = document.getElementById("modal-image");
@@ -177,21 +200,25 @@
   const diffChoices = Array.from(document.querySelectorAll(".diff-choice"));
   const formatRadios = Array.from(document.querySelectorAll('input[name="poster-format"]'));
 
-  let modalState = {
-    sceneKey: "parlour",
-    diff: "bold",
-    view: "line",
-    price: 29,
-  };
+  let modalState = { sceneKey: "parlour", diff: "bold", view: "line", price: 29, cat: "printed" };
+
+  function selectFormat(value) {
+    formatRadios.forEach((r) => {
+      const on = r.value === value;
+      r.checked = on;
+      r.closest(".format-option").classList.toggle("is-selected", on);
+      if (on) modalState.price = Number(r.dataset.price);
+    });
+  }
 
   function updateModalUI() {
     const scene = SCENES[modalState.sceneKey];
     const meta = DIFF_META[modalState.diff];
 
     modalTitle.textContent = scene.title;
-    modalDesc.textContent = `${scene.description} ${meta.shortNote}`;
+    modalDesc.textContent = scene.description + " " + meta.shortNote;
     modalBadge.textContent = meta.label;
-    modalBadge.className = `badge ${meta.badgeClass}`;
+    modalBadge.className = "badge " + meta.badgeClass;
     modalDiffHint.textContent = meta.hint;
 
     diffChoices.forEach((btn) => {
@@ -207,28 +234,30 @@
     if (modalState.view === "line") {
       const asset = scene.lineByDiff[modalState.diff];
       modalImage.src = asset.webp;
-      modalImage.alt = `${scene.title} ${meta.label} blank line art poster`;
+      modalImage.alt = scene.title + " " + meta.label + " blank line art poster";
       modalCaption.textContent = scene.hasDistinctLinePerDiff
-        ? `Showing ${meta.label} blank line art (live preview updates when you switch difficulty).`
-        : `Showing blank line art preview (${meta.label} edition line weight prepared for final print file).`;
+        ? "Showing " + meta.label + " blank line art (live preview updates when you switch difficulty)."
+        : "Showing blank line art preview (" + meta.label + " edition line weight prepared for final print file).";
     } else if (modalState.view === "colored") {
       modalImage.src = scene.colored.webp;
-      modalImage.alt = `${scene.title} finished colored inspiration`;
-      modalCaption.textContent = "Colored inspiration — finished with colored pencils and alcohol markers.";
+      modalImage.alt = scene.title + " finished colored inspiration";
+      modalCaption.textContent = "Colored inspiration, finished with colored pencils and alcohol markers.";
     } else {
       modalImage.src = SCALE_PHOTO.webp;
       modalImage.alt = "In-progress A2 poster-size coloring page spread flat on a wooden dining table";
-      modalCaption.textContent = "Real A2 / 18×24″ tabletop scale — plenty of room for slow, relaxing evenings.";
+      modalCaption.textContent = "Real A2 / 18 by 24 inch tabletop scale, plenty of room for slow, relaxing evenings.";
     }
 
-    modalAddBtn.textContent = `Add to Bag — $${modalState.price}`;
+    modalAddBtn.textContent = "Add to Bag — $" + modalState.price;
   }
 
-  function openModal(productId) {
+  function openModal(productId, cat) {
     const product = PRODUCTS.find((p) => p.id === productId) || PRODUCTS[0];
     modalState.sceneKey = product.sceneKey;
     modalState.diff = product.diff;
-    modalState.view = cardViewState[product.id] === "colored" ? "colored" : "line";
+    modalState.cat = cat === "lineart" ? "lineart" : "printed";
+    modalState.view = cardViewState[modalState.cat + ":" + product.id] === "colored" ? "colored" : "line";
+    selectFormat(modalState.cat === "lineart" ? "pdf" : "a2");
     previewNotice.hidden = true;
     updateModalUI();
     modalBackdrop.hidden = false;
@@ -244,14 +273,14 @@
   document.addEventListener("click", (e) => {
     const modeBtn = e.target.closest("[data-card-mode]");
     if (modeBtn) {
-      cardViewState[modeBtn.dataset.id] = modeBtn.dataset.cardMode;
-      renderCatalog();
+      const key = modeBtn.dataset.key;
+      cardViewState[key] = modeBtn.dataset.cardMode;
+      renderCatalog(key.split(":")[0]);
       return;
     }
-
     const openTrigger = e.target.closest("[data-open-modal]");
     if (openTrigger) {
-      openModal(openTrigger.dataset.openModal);
+      openModal(openTrigger.dataset.openModal, openTrigger.dataset.cat);
     }
   });
 
@@ -298,5 +327,20 @@
     if (e.key === "Escape" && !modalBackdrop.hidden) closeModal();
   });
 
-  renderCatalog();
+  const supplyNote = document.getElementById("supply-note");
+  const supplyNoteText = document.getElementById("supply-note-text");
+  document.querySelectorAll(".supply-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const name = btn.dataset.supply.replace(/&amp;/g, "&");
+      supplyNoteText.textContent = "Our recommended pick for " + name + " will link to partner and affiliate stores (Amazon, Temu, and art-supply partners) once Colourish launches. No links are connected yet.";
+      supplyNote.hidden = false;
+      supplyNote.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  });
+  document.getElementById("supply-note-dismiss").addEventListener("click", () => {
+    supplyNote.hidden = true;
+  });
+
+  renderCatalog("lineart");
+  renderCatalog("printed");
 })();

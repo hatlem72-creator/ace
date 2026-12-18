@@ -1450,3 +1450,84 @@ h3 {
   .page-home .home-hero-copy { margin-top: 1.75rem; }
   .page-home .home-hero-actions { margin-top: 1.4rem; }
 }
+
+/* ===== v6: Shop dropdown + 3 shop categories ===== */
+.site-header { z-index: 60; }
+.nav-shop { position: relative; display: inline-flex; align-items: center; gap: 0.2rem; }
+.nav-shop-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 24px; padding: 0; border: 0; background: transparent;
+  color: var(--ink-body); border-radius: 6px;
+}
+.nav-shop-toggle:hover { color: var(--forest); }
+.nav-shop-toggle svg { transition: transform 0.16s ease; }
+.nav-shop.is-open .nav-shop-toggle svg { transform: rotate(180deg); }
+.shop-submenu {
+  position: absolute; top: calc(100% + 12px); left: 50%;
+  transform: translateX(-50%) translateY(-4px);
+  min-width: 180px; padding: 0.45rem;
+  background: #fff; border: 1px solid var(--border); border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(26, 25, 24, 0.12);
+  display: flex; flex-direction: column; gap: 2px;
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  z-index: 70;
+}
+.shop-submenu::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
+.shop-submenu a {
+  display: block; padding: 0.55rem 0.85rem; border-radius: 9px;
+  font-size: 0.9rem; font-weight: 500; color: var(--ink-body); white-space: nowrap; text-align: left;
+}
+.shop-submenu a:hover, .shop-submenu a:focus-visible { background: var(--bg-soft); color: var(--forest); }
+.nav-shop.is-open .shop-submenu,
+.nav-shop:focus-within .shop-submenu { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+@media (hover: hover) {
+  .nav-shop:hover .shop-submenu { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+}
+
+.shop-intro-cats { padding: 3.25rem 0 2.25rem; text-align: center; }
+.shop-intro-cats h1 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
+.cat-tabs {
+  margin: 1.75rem auto 0; display: inline-flex; gap: 0.35rem; padding: 0.35rem;
+  background: #fff; border: 1px solid var(--border); border-radius: 999px;
+  box-shadow: var(--shadow-soft); scroll-margin-top: 110px; max-width: 100%;
+}
+.cat-tab {
+  border: 0; background: transparent; color: var(--ink-body);
+  font-size: 0.95rem; font-weight: 600; padding: 0.7rem 1.35rem; border-radius: 999px;
+  white-space: nowrap; transition: background-color 0.15s ease, color 0.15s ease;
+}
+.cat-tab:hover { color: var(--forest); }
+.cat-tab.is-active { background: var(--forest); color: #fff; }
+.cat-panel[hidden] { display: none; }
+.cat-panel { padding-top: 2.5rem; }
+.catalog-header h2 { margin-top: 0.1rem; }
+
+.supply-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; }
+.supply-card {
+  background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-soft);
+}
+.supply-art { background: var(--bg); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: center; padding: 0.75rem; }
+.supply-art svg { width: 100%; height: auto; max-height: 170px; }
+.supply-body { padding: 1.2rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; gap: 0.55rem; }
+.supply-body h3 { font-size: 1.12rem; line-height: 1.25; }
+.supply-body p { margin: 0 0 0.6rem; font-size: 0.9rem; color: var(--ink-body); }
+.supply-body .btn { margin-top: auto; align-self: flex-start; }
+.supply-note { margin-top: 1.75rem; max-width: 640px; }
+
+.difficulty-section.is-compact { padding: 4rem 0; }
+.difficulty-section.is-compact .diff-body { padding: 1.1rem 1.2rem 1.25rem; }
+.difficulty-section.is-compact .diff-body p { margin-bottom: 0; }
+.shop-faq-band { padding: 0 0 3.5rem; }
+
+@media (max-width: 980px) {
+  .supply-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .shop-submenu { min-width: 170px; }
+  .cat-tabs { display: flex; width: 100%; gap: 0.2rem; padding: 0.3rem; }
+  .cat-tab { flex: 1 1 0; padding: 0.65rem 0.4rem; font-size: 0.82rem; }
+  .supply-grid { grid-template-columns: 1fr; }
+  .shop-intro-cats { padding: 2.25rem 0 1.5rem; }
+}

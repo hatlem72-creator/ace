@@ -10,16 +10,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body class="page-faq">
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html?v=5" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
+      <a href="index.html?v=6" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="index.html?v=5#why">Why?</a>
-        <a href="shop.html?v=5">Shop</a>
-        <a href="faq.html?v=5" aria-current="page">FAQ</a>
+        <a href="index.html?v=6#why">Why?</a>
+        <div class="nav-shop">
+          <a href="shop.html?v=6" class="nav-shop-link">Shop</a>
+          <button type="button" class="nav-shop-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="shop-submenu" aria-label="Show shop categories"><svg viewBox="0 0 12 8" width="10" height="7" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="shop-submenu" id="shop-submenu">
+            <a href="shop.html?v=6#line-art">Line Art</a>
+            <a href="shop.html?v=6#supplies">Supplies</a>
+            <a href="shop.html?v=6#posters">Posters (Printed)</a>
+          </div>
+        </div>
+        <a href="faq.html?v=6" aria-current="page">FAQ</a>
       </nav>
     </div>
   </header>
@@ -78,21 +86,22 @@
     <section class="pace-section">
       <div class="container pace-inner">
         <p class="pace-copy">Ready to start? Find the poster scene that&rsquo;s calling you.</p>
-        <a href="shop.html?v=5" class="btn btn-primary btn-lg">See All Posters &rarr;</a>
+        <a href="shop.html?v=6" class="btn btn-primary btn-lg">Go to Shop</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a href="index.html?v=5" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
+      <a href="index.html?v=6" class="brand-logo" aria-label="Colourish home"><svg viewBox="0 0 190 40" width="148" height="31" role="img" aria-hidden="true"><text x="95" y="30" text-anchor="middle" class="logo-text">Colour<tspan class="logo-italic">ish</tspan><tspan fill="#c95b3c">.</tspan></text></svg></a>
       <div class="footer-links">
-        <a href="index.html?v=5#why">Why?</a>
-        <a href="shop.html?v=5">Shop</a>
-        <a href="faq.html?v=5">FAQ</a>
+        <a href="index.html?v=6#why">Why?</a>
+        <a href="shop.html?v=6">Shop</a>
+        <a href="faq.html?v=6">FAQ</a>
       </div>
       <p class="footer-note">Original poster-size colouring pages for grown-ups.</p>
     </div>
   </footer>
+  <script src="nav.js?v=6"></script>
 </body>
 </html>
