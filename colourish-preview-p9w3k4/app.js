@@ -27,8 +27,8 @@
       tagline: "Vintage sofa, patterned cushions & leafy potted plants.",
       description:
         "A cosy vintage parlour scene: a plush tufted sofa piled with patterned cushions, leafy houseplants, stacked books, and a fringed rug, full of inviting areas to colour.",
-      colored: { webp: "assets/crew1-pencil.webp?v=7", jpg: "assets/crew1-pencil.jpg?v=7" },
-      acrylic: { webp: "assets/crew1-acrylic.webp?v=7", jpg: "assets/crew1-acrylic.jpg?v=7" },
+      colored: { webp: "assets/crew1-pencil.webp?v=7b", jpg: "assets/crew1-pencil.jpg?v=7b" },
+      acrylic: { webp: "assets/crew1-acrylic.webp?v=7b", jpg: "assets/crew1-acrylic.jpg?v=7b" },
       lineByDiff: {
         bold: { webp: "assets/crew1-bold-line.webp?v=1", jpg: "assets/crew1-bold-line.jpg?v=1" },
         medium: { webp: "assets/crew1-medium-line.webp?v=1", jpg: "assets/crew1-medium-line.jpg?v=1" },
@@ -41,8 +41,8 @@
       tagline: "Brick ledge, crescent moon, string lights & chimney pots.",
       description:
         "A warm brick city rooftop ledge beneath a glowing crescent moon, twinkling stars and fluffy clouds, with terracotta chimney pots, string lights, and potted rooftop herbs.",
-      colored: { webp: "assets/crew2-pencil.webp?v=7", jpg: "assets/crew2-pencil.jpg?v=7" },
-      acrylic: { webp: "assets/crew2-acrylic.webp?v=7", jpg: "assets/crew2-acrylic.jpg?v=7" },
+      colored: { webp: "assets/crew2-pencil.webp?v=7b", jpg: "assets/crew2-pencil.jpg?v=7b" },
+      acrylic: { webp: "assets/crew2-acrylic.webp?v=7b", jpg: "assets/crew2-acrylic.jpg?v=7b" },
       lineByDiff: {
         bold: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
         medium: { webp: "assets/crew2-line.webp?v=1", jpg: "assets/crew2-line.jpg?v=1" },
@@ -55,8 +55,8 @@
       tagline: "Sunlit glasshouse, monstera leaves, teacups & a woven basket.",
       description:
         "A quiet Sunday morning inside a conservatory greenhouse: big monstera and fern leaves, hanging plants, a wooden potting bench with a teapot and teacups, and a woven basket.",
-      colored: { webp: "assets/crew3-pencil.webp?v=7", jpg: "assets/crew3-pencil.jpg?v=7" },
-      acrylic: { webp: "assets/crew3-acrylic.webp?v=7", jpg: "assets/crew3-acrylic.jpg?v=7" },
+      colored: { webp: "assets/crew3-pencil.webp?v=7b", jpg: "assets/crew3-pencil.jpg?v=7b" },
+      acrylic: { webp: "assets/crew3-acrylic.webp?v=7b", jpg: "assets/crew3-acrylic.jpg?v=7b" },
       lineByDiff: {
         bold: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
         medium: { webp: "assets/crew3-line.webp?v=1", jpg: "assets/crew3-line.jpg?v=1" },
