@@ -13,147 +13,168 @@
     1: {
       title: "Becoming",
       img: "day01",
-      alt: "Poster: WHO ARE YOU BECOMING — AND IS THAT THE PERSON YOU ARE CONSCIOUSLY CHOOSING OR THE PERSON YOU ARE QUIETLY SETTLING FOR?",
+      question: "Who are you becoming — and is that the person you are consciously choosing, or the person you are quietly settling for?",
+      alt: "Risograph illustration of a woman in a faceted charcoal and burnt-rust coat looking up an architectural staircase.",
       reflection: "You are becoming someone every day, whether you choose it or not. Drift is a choice too, just one you never signed. Look at the direction you are actually moving in, not the one you talk about.",
       practice: "Write down the person you are becoming if nothing changes. Then write down the person you would choose to become. List three differences, and one thing you will do today that the second person would do."
     },
     2: {
       title: "The Hard Truth",
       img: "day02",
-      alt: "Poster: WHAT TRUTH, IF YOU FULLY ACCEPTED IT TODAY, WOULD MAKE YOUR CURRENT LIFE IMPOSSIBLE TO CONTINUE?",
+      question: "What truth, if you fully accepted it today, would make your current life impossible to continue?",
+      alt: "Risograph illustration of a man in a slate trench coat standing beside a sharp chasm in a stone courtyard.",
       reflection: "Some truths are uncomfortable because accepting them would cost you something: a habit, a job, a relationship, an excuse. So you keep them half-believed. Name the one truth you keep at arm's length.",
       practice: "Finish this sentence without editing: “If I fully accepted that ___, I could no longer ___.” Write it out completely, then write what you are protecting by not accepting it."
     },
     3: {
       title: "Without the Mask",
       img: "day03",
-      alt: "Poster: IF YOU STOPPED EXPLAINING, JUSTIFYING, AND MANAGING HOW OTHERS SEE YOU — WHO WOULD BE LEFT?",
+      question: "If you stopped explaining, justifying, and managing how others see you — who would be left?",
+      alt: "Risograph illustration of a woman seated calmly alone at a minimalist geometric table with an empty chair opposite.",
       reflection: "A lot of energy goes into managing the impression you make. Explanations, excuses, the edited version. Strip all of that away and see who is standing underneath.",
       practice: "Write who you would be if you never had to explain yourself to anyone again. What would you stop doing? What would you finally say?"
     },
     4: {
       title: "Hidden Desire",
       img: "day04",
-      alt: "Poster: What desire have you dressed up as 'not important' so you don't have to risk being disappointed by it?",
+      question: "What desire have you dressed up as “not important” so you don’t have to risk being disappointed by it?",
+      alt: "Risograph illustration of a man in a faceted overcoat gazing upward toward a burnt-rust architectural tower.",
       reflection: "Calling something “not important” is a safe way to want it without risking failure. If it never mattered, it can never hurt. That protection has a price.",
       practice: "Name one desire you have written off as unimportant. Write why you really set it aside, and what one small step toward it would look like this week."
     },
     5: {
       title: "Kept Close",
       img: "day05",
-      alt: "Poster: WHO IN YOUR LIFE DO YOU KEEP CLOSE BECAUSE THEY CONFIRM THE VERSION OF YOURSELF YOU ARE MOST AFRAID TO OUTGROW?",
+      question: "Who in your life do you keep close because they confirm the version of yourself you are most afraid to outgrow?",
+      alt: "Risograph illustration of a woman in a warm-chalk blazer walking toward a sunlit doorway while a dark figure remains under a burnt-rust arch.",
       reflection: "Some people like you best as you were. Their comfort can quietly keep you small. Notice who makes it easy to stay the same.",
       practice: "List the people you spend the most time with. Next to each, write whether they pull you forward or keep you where you are, and why."
     },
     6: {
       title: "Quiet Decay",
       img: "day06",
-      alt: "Poster with DAY 6: WHAT PART OF YOUR LIFE ARE YOU QUIETLY LETTING DECAY BECAUSE FIXING IT WOULD FORCE YOU TO ADMIT YOU ALREADY KNOW WHAT'S WRONG?",
+      question: "What part of your life are you quietly letting decay because fixing it would force you to admit you already know what’s wrong?",
+      alt: "Risograph illustration of a man facing a fractured geometric wall revealing a burnt-rust space behind it.",
       reflection: "Neglect is rarely ignorance. Often you already know what is wrong, and fixing it would mean admitting it. So it sits there and slowly gets worse.",
       practice: "Name one part of your life you are letting slide. Write what you already know is wrong with it, and the first repair you will make within 48 hours."
     },
     7: {
       title: "Trait or Choice",
       img: "day07",
-      alt: "Poster: What BEHAVIOR DO YOU KEEP CALLING A PERSONALITY TRAIT SO YOU NEVER HAVE TO TREAT IT AS A CHOICE?",
+      question: "What behavior do you keep calling a personality trait so you never have to treat it as a choice?",
+      alt: "Risograph illustration of a woman standing beside a tall angular mirror whose reflection turns slightly differently.",
       reflection: "“That's just how I am” ends the conversation before it starts. Many habits hide behind personality labels. If it is a choice, it can be changed.",
       practice: "Write down one behaviour you call “just who I am”. Then rewrite it as a choice: “I choose to ___.” Note what changes when you see it that way."
     },
     8: {
       title: "Under Pressure",
       img: "day08",
-      alt: "Poster: WHO DO YOU BECOME THE MOMENT THINGS GET DIFFICULT — AND IS THAT PERSON TRUSTWORTHY?",
+      question: "Who do you become the moment things get difficult — and is that person trustworthy?",
+      alt: "Risograph illustration of a man walking steadily across a narrow geometric stone bridge between dark cliffs.",
       reflection: "Anyone can be steady when things are easy. Difficulty shows who you really are: the one who blames, avoids, snaps, or stays. Look at that person honestly.",
       practice: "Recall the last time things got hard. Write exactly how you reacted, and whether you would trust that version of you with something important."
     },
     9: {
       title: "Your Decision",
       img: "day09",
-      alt: "Poster with DAY 9: WHAT DECISION ARE YOU STILL TREATING AS SOMETHING THAT 'HAPPENED TO YOU' INSTEAD OF SOMETHING YOU CHOSE AND THEN NEVER CORRECTED?",
+      question: "What decision are you still treating as something that “happened to you” instead of something you chose and then never corrected?",
+      alt: "Risograph illustration from above of a woman standing at a sharp fork of geometric paths in a stone plaza.",
       reflection: "It is easier to call a choice bad luck. But a decision you made and never corrected is still yours. Owning it is the first step to changing it.",
       practice: "Name one situation you describe as something that “happened to you”. Write the choice you made that led there, and what correcting it would take."
     },
     10: {
       title: "The Lie",
       img: "day10",
-      alt: "Poster: WHAT ARE YOU LYING TO YOURSELF ABOUT RIGHT NOW SO YOU DON'T HAVE TO FEEL THE CONSEQUENCE?",
+      question: "What are you lying to yourself about right now so you don’t have to feel the consequence?",
+      alt: "Risograph portrait of a man with stark horizontal blind shadows crossing his face in front of burnt-rust light.",
       reflection: "Self-deception is usually about avoiding a feeling: disappointment, guilt, fear. The lie keeps the feeling away for now, and keeps the problem in place.",
       practice: "Write the lie you are telling yourself right now. Then write the feeling it helps you avoid, and what happens if you stop avoiding it."
     },
     11: {
       title: "Inside You",
       img: "day11",
-      alt: "Poster: IF NOTHING EXTERNAL HAS TO CHANGE FOR YOUR LIFE TO FEEL DIFFERENT, WHAT INSIDE YOU ARE YOU STILL UNWILLING TO CONFRONT?",
+      question: "If nothing external has to change for your life to feel different, what inside you are you still unwilling to confront?",
+      alt: "Risograph illustration of a woman seated quietly with closed eyes on a concrete bench inside a sunlit atrium.",
       reflection: "It is tempting to wait for circumstances to change: more money, more time, different people. Often the real obstacle is something inside you that you keep postponing.",
       practice: "Write what you keep saying needs to change outside you. Then write what inside you would still be the same, and what confronting it would require."
     },
     12: {
       title: "Your Story",
       img: "day12",
-      alt: "Poster: What Story do you keep repeating that keeps you from having to change?",
+      question: "What story do you keep repeating that keeps you from having to change?",
+      alt: "Risograph illustration of a man walking along a curved modernist colonnade under a burnt-rust sky.",
       reflection: "A story repeated often enough starts to feel like fact. “I'm not the kind of person who…” or “It's too late for me…” can be comfortable hiding places.",
       practice: "Write the story about yourself you repeat most. Ask: what does this story let me avoid? Then write a truer version of it."
     },
     13: {
       title: "Already Known",
       img: "day13",
-      alt: "Poster: WHAT DO YOU ALREADY KNOW ABOUT YOURSELF THAT YOU KEEP PRETENDING YOU HAVEN'T FIGURED OUT YET?",
+      question: "What do you already know about yourself that you keep pretending you haven’t figured out yet?",
+      alt: "Risograph illustration of a woman leaning by a tall corner window overlooking geometric slate rooftops.",
       reflection: "Sometimes the answer is already there, and the pretending is the work. You keep gathering more information so you don't have to act on what you know.",
       practice: "Finish: “I already know that I ___.” Write it plainly. Then write what you have been doing instead of acting on it."
     },
     14: {
       title: "Real or Easier",
       img: "day14",
-      alt: "Poster: WHICH VERSION OF YOU IS REAL, AND WHICH ONE EXISTS ONLY BECAUSE IT IS EASIER FOR OTHER PEOPLE TO LOVE?",
+      question: "Which version of you is real, and which one exists only because it is easier for other people to love?",
+      alt: "Risograph illustration of a man standing between architectural screens, his coat split between cool slate and burnt rust.",
       reflection: "There is the version of you that is easy to love, and the version that is real. They are not always the same. Notice where you edit yourself to be accepted.",
       practice: "Describe the version of you other people find easy. Then describe the version you hide. Write one place where you will let the real one show."
     },
     15: {
       title: "The Negotiation",
       img: "day15",
-      alt: "Poster: What truth about yourself have you been negotiating with for years, hoping it would get quieter?",
+      question: "What truth about yourself have you been negotiating with for years, hoping it would get quieter?",
+      alt: "Risograph illustration of a woman seated at a long dark table facing her own tall shadow on the wall.",
       reflection: "Some truths don't fade with time. You bargain with them, postpone them, hope they lose their voice. They usually don't.",
       practice: "Name the truth you have been negotiating with for years. Write the bargains you have made with it, and what it would mean to stop negotiating."
     },
     16: {
       title: "After the Performance",
       img: "day16",
-      alt: "Poster: WHO are you when the performance ends and no one is left to impress?",
+      question: "Who are you when the performance ends and no one is left to impress?",
+      alt: "Risograph illustration of a man loosening his collar backstage beside a dark curtain looking into an empty hall.",
       reflection: "When the audience leaves, what remains? The answer shows what is yours and what was only for show.",
       practice: "Think about the last time you were completely alone with nothing to prove. Write who you were then, and how that differs from who you are in front of others."
     },
     17: {
       title: "What You Abandoned",
       img: "day17",
-      alt: "Poster: Which part of yourself did you abandon so that someone else would stay?",
+      question: "Which part of yourself did you abandon so that someone else would stay?",
+      alt: "Risograph illustration of a woman walking through an arched colonnade, glancing back toward a glowing burnt-rust doorway.",
       reflection: "To keep someone, people sometimes give up a part of themselves: a passion, an opinion, a way of being. It can feel like love, and still be a loss.",
       practice: "Write which part of yourself you set aside for someone else. When did it happen? What would it take to take it back?"
     },
     18: {
       title: "No Judgment",
       img: "day18",
-      alt: "Poster: WHAT would YOU DO, say, or STOP DOING if you knew NO ONE WOULD EVER JUDGE YOU, FOR IT?",
+      question: "What would you do, say, or stop doing if you knew no one would ever judge you for it?",
+      alt: "Risograph illustration of a man standing freely on an open modernist rooftop terrace overlooking stark hills and a burnt-rust sky.",
       reflection: "Fear of judgment edits your choices before you make them. Imagine it gone, and see what you would actually want.",
       practice: "Write three things you would do, say or stop doing if no one would ever judge you. Circle the one that matters most, and write what stops you."
     },
     19: {
       title: "Understood",
       img: "day19",
-      alt: "Poster: Who would you be if you stopped needing to be understood?",
+      question: "Who would you be if you stopped needing to be understood?",
+      alt: "Risograph illustration of a woman in a slate jacket striding calmly forward out of dark monoliths into open light.",
       reflection: "Needing to be understood gives other people power over your decisions. You explain, wait for approval, and hold back. Let go of that need and see who appears.",
       practice: "Write one decision you have delayed because you wanted others to understand it. Then write what you would do if their understanding didn't matter."
     },
     20: {
       title: "Broken Promises",
       img: "day20",
-      alt: "Poster with DAY 20: WHAT PROMISE TO YOURSELF HAVE YOU BROKEN SO MANY TIMES YOU STOPPED BELIEVING YOU?",
+      question: "What promise to yourself have you broken so many times you stopped believing you?",
+      alt: "Risograph illustration of a man seated on stone steps looking forward toward a bright architectural threshold.",
       reflection: "Every broken promise to yourself costs trust. Break enough of them and you stop believing your own word. That is worth looking at directly.",
       practice: "Name one promise to yourself you keep breaking. Write why it keeps happening, and one promise small enough that you will definitely keep it today."
     },
     21: {
       title: "One Honest Rule",
       img: "day21",
-      alt: "Poster with DAY 21: IF YOU HAD TO LIVE BY ONE HONEST RULE STARTING TOMORROW, WHAT WOULD IT BE?",
+      question: "If you had to live by one honest rule starting tomorrow, what would it be?",
+      alt: "Risograph illustration of a woman standing tall in an open modernist doorway facing a clear horizon.",
       reflection: "Twenty days of looking inward come down to this: what will you live by from here? One honest rule, chosen by you, is worth more than a long list of intentions.",
       practice: "Write your one honest rule in a single sentence. Then write exactly how you will live by it tomorrow, and what you will do when you slip."
     }
@@ -230,13 +251,13 @@
   };
 
   function picture(name, cls, alt, w, h) {
-    return '<picture><source srcset="img/' + name + '.webp" type="image/webp">' +
-      '<img class="' + cls + '" src="img/' + name + '.jpg" alt="' + alt + '" width="' + w + '" height="' + h + '" decoding="async"></picture>';
+    return '<picture><source srcset="img/' + name + '.webp?v=riso1" type="image/webp">' +
+      '<img class="' + cls + '" src="img/' + name + '.jpg?v=riso1" alt="' + alt + '" width="' + w + '" height="' + h + '" decoding="async"></picture>';
   }
 
   function topbar() {
     return '<header class="topbar">' +
-      '<div class="brand"><img class="brand-logo" src="assets/youonyou-logo.svg?v=1" alt="youonyou" width="386" height="97"></div>' +
+      '<div class="brand"><img class="brand-logo" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97"></div>' +
       '<div class="topbar-right"><span class="days-total">21 days</span>' +
       '<button class="icon-btn" id="settings-open" aria-label="Settings" aria-haspopup="dialog">' + ICON.gear + '</button></div>' +
       '</header>';
@@ -257,7 +278,7 @@
     app.innerHTML =
       '<section class="day-cover' + (animate ? " reveal" : "") + '" data-cover-day="' + n + '" aria-label="Day ' + n + ' cover">' +
         '<div class="cover-top">' +
-          '<img class="wordmark" src="assets/youonyou-logo.svg?v=1" alt="youonyou" width="386" height="97">' +
+          '<img class="wordmark" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97">' +
           '<p class="cover-appname">21-day truth calendar</p>' +
         '</div>' +
         '<div class="cover-hero">' +
@@ -317,8 +338,8 @@
     app.innerHTML =
       '<section class="welcome reveal">' +
       topbar() +
-      '<div class="cover-wrap">' + picture("cover", "cover", "Poster: 21 DAYS. NO EXCUSES. JUST YOU ON YOU.", 864, 1152) + '</div>' +
-      '<h1 class="welcome-title"><img class="welcome-logo" src="assets/youonyou-logo.svg?v=1" alt="youonyou" width="386" height="97"><span>21-day truth calendar</span></h1>' +
+      '<div class="cover-wrap">' + picture("cover", "cover", "Risograph illustration of an open modernist architectural doorway leading into warm chalk light and a burnt-rust sky.", 1200, 900) + '</div>' +
+      '<h1 class="welcome-title"><img class="welcome-logo" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97"><span>21-day truth calendar</span></h1>' +
       '<p class="welcome-intro">One hard question a day for 21 days. Read it, sit with it, write the truth. A new question opens each morning.</p>' +
       '<button class="btn btn-teal start-btn" id="start-btn">Start my 21 days</button>' +
       '<p class="welcome-foot">Your progress is saved on this device.</p>' +
@@ -362,7 +383,8 @@
             '<button class="round-btn" id="next-btn" aria-label="Next day"' + (nextOk ? "" : " disabled") + '>' + ICON.next + '</button>' +
           '</div>' +
         '</div>' +
-        picture(d.img, "illustration", esc(d.alt), 1000, 1500) +
+        picture(d.img, "illustration", esc(d.alt), 1200, 900) +
+        '<p class="truth-question">' + esc(d.question) + '</p>' +
         '<p class="section-label">Reflection</p>' +
         '<p class="reflection">' + esc(d.reflection) + '</p>' +
         '<section class="card">' +
@@ -541,8 +563,8 @@
     app.innerHTML =
       topbar() +
       '<section class="closing' + (animate ? " reveal" : "") + '" aria-label="Closing words">' +
-        '<div class="closing-art">' + picture("closing", "closing-img", "Poster: YOU LOOKED. NOW LIVE LIKE YOU SAW IT.", 864, 1152) + '</div>' +
-        '<img class="wordmark closing-wordmark" src="assets/youonyou-logo.svg?v=1" alt="youonyou" width="386" height="97">' +
+        '<div class="closing-art">' + picture("closing", "closing-img", "Risograph illustration of a calm minimalist rooftop pavilion framing a clear warm-chalk horizon and burnt-rust sky.", 1200, 900) + '</div>' +
+        '<img class="wordmark closing-wordmark" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97">' +
         '<p class="section-label closing-kicker">Closing words</p>' +
         '<h1 class="closing-title">You looked.</h1>' +
         '<p class="closing-text">21 days of honest questions, answered by you.</p>' +
