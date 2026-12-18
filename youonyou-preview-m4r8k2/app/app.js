@@ -251,13 +251,13 @@
   };
 
   function picture(name, cls, alt, w, h) {
-    return '<picture><source srcset="img/' + name + '.webp?v=riso1" type="image/webp">' +
-      '<img class="' + cls + '" src="img/' + name + '.jpg?v=riso1" alt="' + alt + '" width="' + w + '" height="' + h + '" decoding="async"></picture>';
+    return '<picture><source srcset="img/' + name + '.webp?v=riso2" type="image/webp">' +
+      '<img class="' + cls + '" src="img/' + name + '.jpg?v=riso2" alt="' + alt + '" width="' + w + '" height="' + h + '" decoding="async"></picture>';
   }
 
   function topbar() {
     return '<header class="topbar">' +
-      '<div class="brand"><img class="brand-logo" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97"></div>' +
+      '<div class="brand"><img class="brand-logo" src="assets/youonyou-logo.svg?v=riso2" alt="youonyou" width="386" height="97"></div>' +
       '<div class="topbar-right"><span class="days-total">21 days</span>' +
       '<button class="icon-btn" id="settings-open" aria-label="Settings" aria-haspopup="dialog">' + ICON.gear + '</button></div>' +
       '</header>';
@@ -278,7 +278,7 @@
     app.innerHTML =
       '<section class="day-cover' + (animate ? " reveal" : "") + '" data-cover-day="' + n + '" aria-label="Day ' + n + ' cover">' +
         '<div class="cover-top">' +
-          '<img class="wordmark" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97">' +
+          '<img class="wordmark" src="assets/youonyou-logo.svg?v=riso2" alt="youonyou" width="386" height="97">' +
           '<p class="cover-appname">21-day truth calendar</p>' +
         '</div>' +
         '<div class="cover-hero">' +
@@ -339,7 +339,7 @@
       '<section class="welcome reveal">' +
       topbar() +
       '<div class="cover-wrap">' + picture("cover", "cover", "Risograph illustration of an open modernist architectural doorway leading into warm chalk light and a burnt-rust sky.", 1200, 900) + '</div>' +
-      '<h1 class="welcome-title"><img class="welcome-logo" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97"><span>21-day truth calendar</span></h1>' +
+      '<h1 class="welcome-title"><img class="welcome-logo" src="assets/youonyou-logo.svg?v=riso2" alt="youonyou" width="386" height="97"><span>21-day truth calendar</span></h1>' +
       '<p class="welcome-intro">One hard question a day for 21 days. Read it, sit with it, write the truth. A new question opens each morning.</p>' +
       '<button class="btn btn-teal start-btn" id="start-btn">Start my 21 days</button>' +
       '<p class="welcome-foot">Your progress is saved on this device.</p>' +
@@ -564,7 +564,7 @@
       topbar() +
       '<section class="closing' + (animate ? " reveal" : "") + '" aria-label="Closing words">' +
         '<div class="closing-art">' + picture("closing", "closing-img", "Risograph illustration of a calm minimalist rooftop pavilion framing a clear warm-chalk horizon and burnt-rust sky.", 1200, 900) + '</div>' +
-        '<img class="wordmark closing-wordmark" src="assets/youonyou-logo.svg?v=riso1" alt="youonyou" width="386" height="97">' +
+        '<img class="wordmark closing-wordmark" src="assets/youonyou-logo.svg?v=riso2" alt="youonyou" width="386" height="97">' +
         '<p class="section-label closing-kicker">Closing words</p>' +
         '<h1 class="closing-title">You looked.</h1>' +
         '<p class="closing-text">21 days of honest questions, answered by you.</p>' +
