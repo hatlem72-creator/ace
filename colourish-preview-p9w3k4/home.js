@@ -1,8 +1,8 @@
 (() => {
   const SCENES = {
-    parlour: { name: "The Velvet Parlour", pencil: "assets/crew1-pencil.webp?v=7b", acrylic: "assets/crew1-acrylic.webp?v=7b", line: "assets/crew1-medium-line.webp?v=7" },
-    rooftop: { name: "Midnight Rooftop", pencil: "assets/crew2-pencil.webp?v=7b", acrylic: "assets/crew2-acrylic.webp?v=7b", line: "assets/crew2-line.webp?v=7" },
-    greenhouse: { name: "Sunday Greenhouse", pencil: "assets/crew3-pencil.webp?v=7b", acrylic: "assets/crew3-acrylic.webp?v=7b", line: "assets/crew3-line.webp?v=7" },
+    parlour: { name: "The Velvet Parlour", pencil: "assets/crew1-pencil.webp?v=10", acrylic: "assets/crew1-acrylic.webp?v=10", line: "assets/crew1-medium-line.webp?v=7" },
+    rooftop: { name: "Midnight Rooftop", pencil: "assets/crew2-pencil.webp?v=10", acrylic: "assets/crew2-acrylic.webp?v=10", line: "assets/crew2-line.webp?v=7" },
+    greenhouse: { name: "Sunday Greenhouse", pencil: "assets/crew3-pencil.webp?v=10", acrylic: "assets/crew3-acrylic.webp?v=10", line: "assets/crew3-line.webp?v=7" },
   };
 
   const cmp = document.getElementById("cmp");
