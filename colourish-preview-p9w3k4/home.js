@@ -120,4 +120,25 @@
     }, { threshold: 0.5 });
     io.observe(cmp);
   }
+
+  // Free sample modal
+  const freeOpen = document.getElementById("open-free-sample");
+  const freeModal = document.getElementById("free-sample-modal");
+  const freeClose = document.getElementById("close-free-sample");
+  if (freeOpen && freeModal) {
+    const setFree = (open) => {
+      freeModal.hidden = !open;
+      document.body.classList.toggle("modal-open", open);
+      if (open && freeClose) freeClose.focus();
+      if (!open) freeOpen.focus();
+    };
+    freeOpen.addEventListener("click", () => setFree(true));
+    if (freeClose) freeClose.addEventListener("click", () => setFree(false));
+    freeModal.addEventListener("click", (e) => {
+      if (e.target === freeModal) setFree(false);
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !freeModal.hidden) setFree(false);
+    });
+  }
 })();

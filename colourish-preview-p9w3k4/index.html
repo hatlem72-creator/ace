@@ -10,43 +10,71 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body class="page-home">
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html?v=8" class="brand-logo" aria-label="Opuslento home"><span class="opus-wordmark" aria-hidden="true">opus<em>lento</em></span></a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="index.html?v=8#why" aria-current="page">Why?</a>
-        <div class="nav-shop">
-          <a href="shop.html?v=8" class="nav-shop-link">Shop</a>
-          <button type="button" class="nav-shop-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="shop-submenu" aria-label="Show shop categories"><svg viewBox="0 0 12 8" width="10" height="7" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <div class="shop-submenu" id="shop-submenu">
-            <a href="shop.html?v=8#line-art">Line Art</a>
-            <a href="shop.html?v=8#supplies">Supplies</a>
-            <a href="shop.html?v=8#posters">Posters (Printed)</a>
-          </div>
-        </div>
-        <a href="faq.html?v=8">FAQ</a>
-      </nav>
+    <div class="header-bar">
+      <button type="button" class="header-icon-btn nav-drawer-open" id="nav-open-btn" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg>
+      </button>
+      <a href="index.html?v=9" class="brand-logo" aria-label="Opuslento home"><span class="opus-wordmark" aria-hidden="true">opus<em>lento</em></span></a>
+      <a href="shop.html?v=9" class="header-icon-btn header-bag-btn" aria-label="Shop">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1.2 12H4.8L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      </a>
     </div>
   </header>
 
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+  <aside class="nav-drawer" id="nav-drawer" aria-label="Site navigation" aria-hidden="true" hidden>
+    <div class="nav-drawer-head">
+      <a href="index.html?v=9" class="brand-logo" aria-label="Opuslento home"><span class="opus-wordmark" aria-hidden="true">opus<em>lento</em></span></a>
+      <button type="button" class="header-icon-btn nav-drawer-close" id="nav-close-btn" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="nav-drawer-links" aria-label="Primary">
+      <a href="index.html?v=9#why" class="drawer-link" aria-current="page">Why?</a>
+      <div class="drawer-group">
+        <a href="shop.html?v=9" class="drawer-link">Shop</a>
+        <div class="drawer-sublinks">
+          <a href="shop.html?v=9#line-art">Line Art</a>
+          <a href="shop.html?v=9#supplies">Supplies</a>
+          <a href="shop.html?v=9#posters">Posters (Printed)</a>
+        </div>
+      </div>
+      <a href="faq.html?v=9" class="drawer-link">FAQ</a>
+    </nav>
+    <p class="nav-drawer-note">Slow craft on 200 gsm poster paper.</p>
+  </aside>
+
   <main id="top">
-    <section class="home-hero">
-      <div class="container home-hero-photo-wrap">
-        <figure class="home-hero-photo">
-          <picture>
-            <source srcset="assets/hero-coloring-lifestyle.webp?v=1" type="image/webp" />
-            <img src="assets/hero-coloring-lifestyle.jpg?v=1" alt="Hands colouring a large poster-size colouring page on a sunlit wooden dining table, with coloured pencils, markers and a mug of tea" width="1152" height="864" fetchpriority="high" />
-          </picture>
-        </figure>
+    <section class="intro-hero">
+      <div class="intro-flatlay">
+        <picture>
+          <source media="(min-width: 760px)" srcset="assets/hero-flatlay-wide.webp?v=9" type="image/webp" />
+          <source media="(min-width: 760px)" srcset="assets/hero-flatlay-wide.jpg?v=9" type="image/jpeg" />
+          <source srcset="assets/hero-flatlay.webp?v=9" type="image/webp" />
+          <img src="assets/hero-flatlay.jpg?v=9" alt="Overhead studio flat-lay of two white-bordered hand-coloured botanical colouring posters overlapping on terracotta and slate-indigo woven linen, surrounded by coloured pencils and matte acrylic markers" width="1080" height="1440" fetchpriority="high" />
+        </picture>
       </div>
 
+      <div class="intro-band">
+        <p class="intro-band-text">OPUSLENTO &middot; SLOW CRAFT ON 200 GSM PAPER</p>
+      </div>
+
+      <div class="free-strip-wrap">
+        <button type="button" class="free-strip-btn" id="open-free-sample" aria-haspopup="dialog" aria-controls="free-sample-modal">
+          Free colouring page here!
+        </button>
+      </div>
+    </section>
+
+    <section class="home-hero-editorial">
       <div class="container home-hero-copy">
         <h1>Put the phone down.<br /><span class="headline-accent">Colour something worth keeping.</span></h1>
         <div class="home-hero-actions">
-          <a href="shop.html?v=8" class="btn btn-primary btn-lg">Shop</a>
+          <a href="shop.html?v=9" class="btn btn-primary btn-lg">Shop</a>
         </div>
       </div>
     </section>
@@ -94,7 +122,7 @@
         <div class="cmp" id="cmp">
           <img id="cmp-acrylic" class="cmp-img" src="assets/crew1-acrylic.webp?v=7b" alt="The Velvet Parlour poster hand-painted with acrylic paint" draggable="false" />
           <img id="cmp-pencil" class="cmp-img cmp-pencil" src="assets/crew1-pencil.webp?v=7b" alt="The Velvet Parlour poster hand-coloured with coloured pencils" draggable="false" />
-          <img id="cmp-line" class="cmp-img cmp-line" src="assets/crew1-medium-line.webp?v=8" alt="The Velvet Parlour blank black-and-white line art colouring poster" draggable="false" />
+          <img id="cmp-line" class="cmp-img cmp-line" src="assets/crew1-medium-line.webp?v=9" alt="The Velvet Parlour blank black-and-white line art colouring poster" draggable="false" />
 
           <span class="cmp-label cmp-label-line" id="cmp-label-line">Blank Line Art</span>
           <span class="cmp-label cmp-label-pencil" id="cmp-label-pencil">Coloured Pencil</span>
@@ -113,24 +141,45 @@
     <section class="pace-section">
       <div class="container pace-inner">
         <p class="pace-copy">Pick your pace &mdash; <strong>Bold &amp; Easy</strong> for a single relaxed evening, <strong>Medium</strong> for a weekend, or <strong>Detailed</strong> to get lost in for a week.</p>
-        <a href="shop.html?v=8" class="btn btn-primary btn-lg">Go to Shop</a>
+        <a href="shop.html?v=9" class="btn btn-primary btn-lg">Go to Shop</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a href="index.html?v=8" class="brand-logo" aria-label="Opuslento home"><span class="opus-wordmark" aria-hidden="true">opus<em>lento</em></span></a>
+      <a href="index.html?v=9" class="brand-logo" aria-label="Opuslento home"><span class="opus-wordmark" aria-hidden="true">opus<em>lento</em></span></a>
       <div class="footer-links">
-        <a href="index.html?v=8#why">Why?</a>
-        <a href="shop.html?v=8">Shop</a>
-        <a href="faq.html?v=8">FAQ</a>
+        <a href="index.html?v=9#why">Why?</a>
+        <a href="shop.html?v=9">Shop</a>
+        <a href="faq.html?v=9">FAQ</a>
       </div>
       <p class="footer-note">Original poster-size colouring pages for grown-ups.</p>
     </div>
   </footer>
 
-  <script src="home.js?v=8"></script>
-  <script src="nav.js?v=8"></script>
+  <div class="free-modal-backdrop" id="free-sample-modal" role="dialog" aria-modal="true" aria-labelledby="free-modal-title" hidden>
+    <div class="free-modal-card">
+      <button type="button" class="free-modal-close" id="close-free-sample" aria-label="Close free colouring page preview">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <p class="eyebrow">Free Printable Sample</p>
+      <h2 id="free-modal-title">Sunday Greenhouse</h2>
+      <p class="free-modal-copy">Try an Opuslento page at home. Print on A4 or A3 matte paper, put the kettle on, and take a quiet hour.</p>
+      <figure class="free-modal-preview">
+        <picture>
+          <source srcset="assets/crew3-line.webp?v=1" type="image/webp" />
+          <img src="assets/crew3-line.jpg?v=1" alt="Blank black-and-white printable line art of the Sunday Greenhouse colouring page" width="864" height="1152" loading="lazy" />
+        </picture>
+      </figure>
+      <div class="free-modal-actions">
+        <a href="assets/crew3-line.jpg?v=1" download="Opuslento-Sunday-Greenhouse-Free-Line-Art.jpg" class="btn btn-primary btn-lg btn-full">Download Free Line Art (JPG)</a>
+        <p class="free-modal-micro">High-resolution blank line art &middot; free for personal use</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="home.js?v=9"></script>
+  <script src="nav.js?v=9"></script>
 </body>
 </html>
