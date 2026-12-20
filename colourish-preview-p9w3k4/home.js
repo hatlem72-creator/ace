@@ -1,9 +1,4 @@
 (() => {
-  const SCENES = {
-    parlour: { name: "The Velvet Parlour", pencil: "assets/crew1-pencil.webp?v=10", acrylic: "assets/crew1-acrylic.webp?v=10", line: "assets/crew1-medium-line.webp?v=7" },
-    rooftop: { name: "Midnight Rooftop", pencil: "assets/crew2-pencil.webp?v=10", acrylic: "assets/crew2-acrylic.webp?v=10", line: "assets/crew2-line.webp?v=7" },
-    greenhouse: { name: "Sunday Greenhouse", pencil: "assets/crew3-pencil.webp?v=10", acrylic: "assets/crew3-acrylic.webp?v=10", line: "assets/crew3-line.webp?v=7" },
-  };
 
   const cmp = document.getElementById("cmp");
   const lineImg = document.getElementById("cmp-line");
@@ -12,10 +7,6 @@
   const handle = document.getElementById("cmp-handle");
   const vdiv = document.getElementById("cmp-vdiv");
   const hdiv = document.getElementById("cmp-hdiv");
-  const labLine = document.getElementById("cmp-label-line");
-  const labPencil = document.getElementById("cmp-label-pencil");
-  const labAcrylic = document.getElementById("cmp-label-acrylic");
-  const tabs = Array.from(document.querySelectorAll(".scene-tab"));
 
   let x = 50; // vertical divider position (%)
   let y = 50; // horizontal divider position (%)
@@ -29,11 +20,6 @@
     cmp.style.setProperty("--x", x + "%");
     cmp.style.setProperty("--y", y + "%");
     handle.setAttribute("aria-valuenow", String(Math.round(x)));
-    // hide labels when their zone gets too small
-    labLine.style.opacity = x < 24 ? "0" : "1";
-    const rightW = 100 - x;
-    labPencil.style.opacity = rightW < 30 || y < 12 ? "0" : "1";
-    labAcrylic.style.opacity = rightW < 24 || y > 88 ? "0" : "1";
   }
 
   function posFromEvent(e) {
@@ -78,26 +64,6 @@
     e.preventDefault();
     interacted = true;
     render();
-  });
-
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const s = SCENES[tab.dataset.scene];
-      if (!s) return;
-      tabs.forEach((t) => {
-        const on = t === tab;
-        t.classList.toggle("is-active", on);
-        t.setAttribute("aria-selected", String(on));
-      });
-      pencilImg.src = s.pencil;
-      pencilImg.alt = s.name + " poster hand-coloured with coloured pencils";
-      acrylicImg.src = s.acrylic;
-      acrylicImg.alt = s.name + " poster hand-painted with acrylic paint";
-      lineImg.src = s.line;
-      lineImg.alt = s.name + " blank black-and-white line art colouring poster";
-      x = 50; y = 50;
-      render();
-    });
   });
 
   render();

@@ -13,8 +13,8 @@
       level: "bold",
       levelLabel: "Bold & Easy",
       price: "€6",
-      img: "assets/crew1-bold-line.jpg?v=10",
-      webp: "assets/crew1-bold-line.webp?v=10",
+      img: "assets/crew1-bold-line.jpg?v=11",
+      webp: "assets/crew1-bold-line.webp?v=11",
       placeholder: false,
       desc: "Chunky, welcoming outlines of a cosy evening parlour — built for a single relaxed hour with acrylic paint pens or soft-core pencils.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Thick, forgiving lines for matte acrylic pens", "Includes colour-mood reference guide"],
@@ -25,8 +25,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€7",
-      img: "assets/crew1-medium-line.jpg?v=10",
-      webp: "assets/crew1-medium-line.webp?v=10",
+      img: "assets/crew1-medium-line.jpg?v=11",
+      webp: "assets/crew1-medium-line.webp?v=11",
       placeholder: false,
       desc: "Balanced botanical details, woven textiles, and warm lamp glow. Ideal for a quiet weekend at the kitchen table.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Balanced line weight for pencils & fine-tip acrylics", "Beginner-friendly with room for shading"],
@@ -37,8 +37,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/crew1-detailed-line.jpg?v=10",
-      webp: "assets/crew1-detailed-line.webp?v=10",
+      img: "assets/crew1-detailed-line.jpg?v=11",
+      webp: "assets/crew1-detailed-line.webp?v=11",
       placeholder: false,
       desc: "Intricate wallpaper patterns, leafy silhouettes, and tiny studio objects to get happily lost in across several evenings.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Fine crisp lines for 0.7 mm detail pens & pencils", "Frame-worthy composition once completed"],
@@ -49,8 +49,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€7",
-      img: "assets/crew2-line.jpg?v=10",
-      webp: "assets/crew2-line.webp?v=10",
+      img: "assets/crew2-line.jpg?v=11",
+      webp: "assets/crew2-line.webp?v=11",
       placeholder: false,
       desc: "String lights, potted figs, and late-summer city silhouettes. Looks striking in deep indigo, terracotta, and warm ochre.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Medium detail — 2 to 4 calm sessions", "Pairs beautifully with matte acrylic pens"],
@@ -61,8 +61,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/crew3-line.jpg?v=10",
-      webp: "assets/crew3-line.webp?v=10",
+      img: "assets/crew3-line.jpg?v=11",
+      webp: "assets/crew3-line.webp?v=11",
       placeholder: false,
       desc: "Glasshouse shelves packed with terracotta pots, ferns, and trailing vines — our flagship slow-craft study.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Rich botanical detail for deep focus", "Print on 200 gsm uncoated matte paper"],
@@ -123,8 +123,8 @@
       title: "The Beautiful Friendship Gang (Book 1)",
       badge: "Ages 3–8 · 23 Pages",
       price: "€9",
-      img: "assets/gang-book1.jpg?v=10",
-      webp: "assets/gang-book1.webp?v=10",
+      img: "assets/gang-book1.jpg?v=11",
+      webp: "assets/gang-book1.webp?v=11",
       placeholder: false,
       desc: "Meet Puff-Puff, Lulu & Quacky, Wobbles, Binky, Squish, Bloop-Bloop, Boing-Boing, and Toasty! Includes a 'Meet the Gang' portrait page plus 10 funny read-aloud stories paired with 10 cosy black line-art scenes.",
       specs: ["23-page printable A4 storybook-colouring book (PDF)", "Acrylic-marker front & back covers + Meet the Gang page", "10 funny read-aloud stories + 10 chunky line-art scenes"],
@@ -134,8 +134,8 @@
       title: "Helping Around the House (Book 2)",
       badge: "Ages 3–8 · 23 Pages",
       price: "€9",
-      img: "assets/gang-book2.jpg?v=10",
-      webp: "assets/gang-book2.webp?v=10",
+      img: "assets/gang-book2.jpg?v=11",
+      webp: "assets/gang-book2.webp?v=11",
       placeholder: false,
       desc: "The gang tackles everyday chores in the silliest ways — washing the car, doing dishes, changing bed sheets, vacuuming, and tidying toys, each with a playful read-aloud story before the colouring page.",
       specs: ["23-page printable A4 storybook-colouring book (PDF)", "Same beloved 8 characters from Book 1", "Clean, bold outlines made for crayons & chunky markers"],
@@ -145,8 +145,8 @@
       title: "Summer Adventures (Book 3)",
       badge: "Ages 3–8 · 23 Pages",
       price: "€9",
-      img: "assets/gang-book3.jpg?v=10",
-      webp: "assets/gang-book3.webp?v=10",
+      img: "assets/gang-book3.jpg?v=11",
+      webp: "assets/gang-book3.webp?v=11",
       placeholder: false,
       desc: "Beach sandcastles, giant ice cream cones, climbing trees, flying among the clouds, school day giggles, and catching fireflies — 10 sunny stories and matching colouring pages.",
       specs: ["23-page printable A4 storybook-colouring book (PDF)", "Includes Meet the Gang + 10 summer read-aloud stories", "Instant home print on standard or heavy A4 paper"],
@@ -194,8 +194,8 @@
       title: "Born and Breed — Plovdiv",
       category: "City & Pride",
       placeholder: false,
-      img: "assets/poster-plovdiv.jpg?v=10",
-      webp: "assets/poster-plovdiv.webp?v=10",
+      img: "assets/poster-plovdiv.jpg?v=11",
+      webp: "assets/poster-plovdiv.webp?v=11",
       desc: "Three tartan-scarf cats standing proud in front of Plovdiv's Roman amphitheatre and Old Town hills under a warm terracotta sun. Printed on archival 200 gsm uncoated matte paper.",
     },
     { id: "poster-bergen", title: "Bergen Rain & Timber", category: "City & Pride", placeholder: true, palette: ["#35525e", "#c95b3c", "#f4ecdf"], code: "CP-02", desc: "Placeholder example in City & Pride — Bryggen wooden facades and autumn rain reflections in A4, A3, and 50 × 70 cm." },
@@ -225,21 +225,21 @@
     { id: "poster-moon", title: "Paper Moon & Stars", category: "Graphic & Character", placeholder: true, palette: ["#1e4d45", "#e2b857", "#f7f1e6"], code: "GC-05", desc: "Placeholder example in Graphic & Character — playful linocut-inspired celestial print." },
   ];
 
-  // --- TAB 3: SUPPLIES (Exactly 8 Amazon-curated products) ---
+  // --- TAB 3: SUPPLIES (5 essentials Amazon-curated products) ---
   const SUPPLIES = [
     {
       id: "supply-acrylic-pens",
       title: "Matte Acrylic Paint Pens — 24-Colour Set",
       tag: "Studio Favourite",
       price: "~€28 on Amazon",
-      img: "assets/supplies-acrylic-pens.jpg?v=10",
-      webp: "assets/supplies-acrylic-pens.webp?v=10",
+      img: "assets/supplies-acrylic-pens.jpg?v=11",
+      webp: "assets/supplies-acrylic-pens.webp?v=11",
       amazonUrl: "https://www.amazon.com/s?k=matte+acrylic+paint+pens+24+set&tag=opuslento-placeholder",
       why: "Opaque, velvety matte coverage that lays flat on 200 gsm uncoated paper with zero bleed-through. The exact look in our interactive slider.",
     },
     {
       id: "supply-detail-pens",
-      title: "Fine-Tip Acrylic Detail Pens — 0.7 mm (12-Pack)",
+      title: "Fine-Tip Acrylic Markers — 0.7 mm (12-Pack)",
       tag: "For Detailed Pages",
       price: "~€18 on Amazon",
       icon: "nib",
@@ -249,7 +249,7 @@
     },
     {
       id: "supply-coloured-pencils",
-      title: "Soft-Core Coloured Pencils — 36-Colour Tin",
+      title: "Soft-Core Coloured Pencils — 36-Tin",
       tag: "Soft Shading",
       price: "~€32 on Amazon",
       icon: "pencil",
@@ -259,7 +259,7 @@
     },
     {
       id: "supply-paper-a4",
-      title: "Heavyweight 200 gsm Matte Paper — A4 (50 Sheets)",
+      title: "Heavyweight 200 gsm Matte A4 Paper (50 Sheets)",
       tag: "Home Printing",
       price: "~€16 on Amazon",
       icon: "paper",
@@ -268,44 +268,14 @@
       why: "Our exact studio paper weight for printing downloadable Opuslento PDFs at home without warping or marker bleed.",
     },
     {
-      id: "supply-paper-a3",
-      title: "Heavyweight 200 gsm Matte Paper — A3 (25 Sheets)",
-      tag: "Poster Printing",
-      price: "~€19 on Amazon",
+      id: "supply-backing",
+      title: "Protective Backing Sheet (A4/A3)",
+      tag: "Clean Edges",
+      price: "~€12 on Amazon",
       icon: "paper",
       accent: "#3d5a6c",
-      amazonUrl: "https://www.amazon.com/s?k=200gsm+matte+uncoated+a3+paper&tag=opuslento-placeholder",
-      why: "Larger A3 sheets for spread-out table colouring sessions that go straight into a standard A3 frame.",
-    },
-    {
-      id: "supply-oak-hanger",
-      title: "Solid Oak Magnetic Poster Hanger (A3 & 50 × 70)",
-      tag: "Framing",
-      price: "~€24 on Amazon",
-      icon: "frame",
-      accent: "#8c6239",
-      amazonUrl: "https://www.amazon.com/s?k=magnetic+oak+wooden+poster+hanger+50cm&tag=opuslento-placeholder",
-      why: "Hang finished colouring pages or Plovdiv-style posters in 30 seconds — matte paper stays glare-free without glass.",
-    },
-    {
-      id: "supply-pen-roll",
-      title: "Canvas Desk Pen Roll & Organiser (36 Slots)",
-      tag: "Desk Calm",
-      price: "~€15 on Amazon",
-      icon: "roll",
-      accent: "#4d6b57",
-      amazonUrl: "https://www.amazon.com/s?k=canvas+pencil+marker+roll+36+slots&tag=opuslento-placeholder",
-      why: "Unrolls quietly beside your cup of tea and packs away in five seconds when the evening ends.",
-    },
-    {
-      id: "supply-kids-markers",
-      title: "Kids' Washable Chunky Markers — 16-Pack (Ages 3–8)",
-      tag: "For Kids Books",
-      price: "~€14 on Amazon",
-      icon: "kids",
-      accent: "#d18b2d",
-      amazonUrl: "https://www.amazon.com/s?k=washable+chunky+broad+tip+kids+markers+16&tag=opuslento-placeholder",
-      why: "Easy-grip broad tips and washable ink designed for little hands colouring The Beautiful Friendship Gang.",
+      amazonUrl: "https://www.amazon.com/s?k=a3+protective+backing+board+sheet+colouring&tag=opuslento-placeholder",
+      why: "Slides under your page so pens never bleed onto the table and edges stay crisp.",
     },
   ];
 
@@ -383,7 +353,7 @@
   const diffGroup = document.getElementById("difficulty-filter-group");
 
   let activeTab = "line-art";
-  let audienceFilter = "all";
+  let audienceFilter = "grown-up";
   let levelFilter = "all";
   let posterCatFilter = "all";
 
@@ -391,8 +361,8 @@
   function renderLineArt() {
     if (!grownupGrid || !kidsGrid) return;
 
-    const showGrownup = audienceFilter === "all" || audienceFilter === "grown-up";
-    const showKids = audienceFilter === "all" || audienceFilter === "kids";
+    const showGrownup = audienceFilter === "grown-up";
+    const showKids = audienceFilter === "kids";
     grownupSection.hidden = !showGrownup;
     kidsSection.hidden = !showKids;
     diffGroup.hidden = !showGrownup;
@@ -460,14 +430,13 @@
             <span class="cat-badge ${p.placeholder ? 'badge-ph' : 'badge-live'}">${p.placeholder ? 'Example Placeholder' : 'Live Example'}</span>
           </div>
           <div class="cat-card-body">
-            <p class="cat-card-kicker">${p.category}</p>
             <h3>${p.title}</h3>
             <div class="size-pills-mini" aria-label="Available sizes">
               <span>A4</span><span>A3</span><span>50 &times; 70 cm</span>
             </div>
             <div class="cat-card-foot">
               <span class="cat-price">From €24</span>
-              <span class="cat-action">Choose size &rarr;</span>
+              
             </div>
           </div>
         </article>
@@ -475,7 +444,7 @@
     }).join("");
   }
 
-  // --- Render Supplies (Exactly 8) ---
+  // --- Render Supplies (5 essentials) ---
   function renderSupplies() {
     if (!suppliesGrid) return;
     suppliesGrid.innerHTML = SUPPLIES.map((s) => {
@@ -495,7 +464,6 @@
               <span class="cat-price">${s.price}</span>
               <a href="${s.amazonUrl}" target="_blank" rel="noopener noreferrer sponsored" class="btn btn-primary btn-sm">View on Amazon &rarr;</a>
             </div>
-            <p class="supply-micro">Curated via Amazon &middot; affiliate-ready link</p>
           </div>
         </article>
       `;
