@@ -13,8 +13,8 @@
       level: "bold",
       levelLabel: "Bold & Easy",
       price: "€6",
-      img: "assets/crew1-bold-line.jpg?v=11",
-      webp: "assets/crew1-bold-line.webp?v=11",
+      img: "assets/crew1-bold-line.jpg?v=12",
+      webp: "assets/crew1-bold-line.webp?v=12",
       placeholder: false,
       desc: "Chunky, welcoming outlines of a cosy evening parlour — built for a single relaxed hour with acrylic paint pens or soft-core pencils.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Thick, forgiving lines for matte acrylic pens", "Includes colour-mood reference guide"],
@@ -25,8 +25,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€7",
-      img: "assets/crew1-medium-line.jpg?v=11",
-      webp: "assets/crew1-medium-line.webp?v=11",
+      img: "assets/crew1-medium-line.jpg?v=12",
+      webp: "assets/crew1-medium-line.webp?v=12",
       placeholder: false,
       desc: "Balanced botanical details, woven textiles, and warm lamp glow. Ideal for a quiet weekend at the kitchen table.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Balanced line weight for pencils & fine-tip acrylics", "Beginner-friendly with room for shading"],
@@ -37,8 +37,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/crew1-detailed-line.jpg?v=11",
-      webp: "assets/crew1-detailed-line.webp?v=11",
+      img: "assets/crew1-detailed-line.jpg?v=12",
+      webp: "assets/crew1-detailed-line.webp?v=12",
       placeholder: false,
       desc: "Intricate wallpaper patterns, leafy silhouettes, and tiny studio objects to get happily lost in across several evenings.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Fine crisp lines for 0.7 mm detail pens & pencils", "Frame-worthy composition once completed"],
@@ -49,8 +49,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€7",
-      img: "assets/crew2-line.jpg?v=11",
-      webp: "assets/crew2-line.webp?v=11",
+      img: "assets/crew2-line.jpg?v=12",
+      webp: "assets/crew2-line.webp?v=12",
       placeholder: false,
       desc: "String lights, potted figs, and late-summer city silhouettes. Looks striking in deep indigo, terracotta, and warm ochre.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Medium detail — 2 to 4 calm sessions", "Pairs beautifully with matte acrylic pens"],
@@ -61,8 +61,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/crew3-line.jpg?v=11",
-      webp: "assets/crew3-line.webp?v=11",
+      img: "assets/crew3-line.jpg?v=12",
+      webp: "assets/crew3-line.webp?v=12",
       placeholder: false,
       desc: "Glasshouse shelves packed with terracotta pots, ferns, and trailing vines — our flagship slow-craft study.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Rich botanical detail for deep focus", "Print on 200 gsm uncoated matte paper"],
@@ -123,8 +123,8 @@
       title: "The Beautiful Friendship Gang (Book 1)",
       badge: "Ages 3–8 · 23 Pages",
       price: "€9",
-      img: "assets/gang-book1.jpg?v=11",
-      webp: "assets/gang-book1.webp?v=11",
+      img: "assets/gang-book1.jpg?v=12",
+      webp: "assets/gang-book1.webp?v=12",
       placeholder: false,
       desc: "Meet Puff-Puff, Lulu & Quacky, Wobbles, Binky, Squish, Bloop-Bloop, Boing-Boing, and Toasty! Includes a 'Meet the Gang' portrait page plus 10 funny read-aloud stories paired with 10 cosy black line-art scenes.",
       specs: ["23-page printable A4 storybook-colouring book (PDF)", "Acrylic-marker front & back covers + Meet the Gang page", "10 funny read-aloud stories + 10 chunky line-art scenes"],
@@ -134,8 +134,8 @@
       title: "Helping Around the House (Book 2)",
       badge: "Ages 3–8 · 23 Pages",
       price: "€9",
-      img: "assets/gang-book2.jpg?v=11",
-      webp: "assets/gang-book2.webp?v=11",
+      img: "assets/gang-book2.jpg?v=12",
+      webp: "assets/gang-book2.webp?v=12",
       placeholder: false,
       desc: "The gang tackles everyday chores in the silliest ways — washing the car, doing dishes, changing bed sheets, vacuuming, and tidying toys, each with a playful read-aloud story before the colouring page.",
       specs: ["23-page printable A4 storybook-colouring book (PDF)", "Same beloved 8 characters from Book 1", "Clean, bold outlines made for crayons & chunky markers"],
@@ -145,8 +145,8 @@
       title: "Summer Adventures (Book 3)",
       badge: "Ages 3–8 · 23 Pages",
       price: "€9",
-      img: "assets/gang-book3.jpg?v=11",
-      webp: "assets/gang-book3.webp?v=11",
+      img: "assets/gang-book3.jpg?v=12",
+      webp: "assets/gang-book3.webp?v=12",
       placeholder: false,
       desc: "Beach sandcastles, giant ice cream cones, climbing trees, flying among the clouds, school day giggles, and catching fireflies — 10 sunny stories and matching colouring pages.",
       specs: ["23-page printable A4 storybook-colouring book (PDF)", "Includes Meet the Gang + 10 summer read-aloud stories", "Instant home print on standard or heavy A4 paper"],
@@ -194,8 +194,8 @@
       title: "Born and Breed — Plovdiv",
       category: "City & Pride",
       placeholder: false,
-      img: "assets/poster-plovdiv.jpg?v=11",
-      webp: "assets/poster-plovdiv.webp?v=11",
+      img: "assets/poster-plovdiv.jpg?v=12",
+      webp: "assets/poster-plovdiv.webp?v=12",
       desc: "Three tartan-scarf cats standing proud in front of Plovdiv's Roman amphitheatre and Old Town hills under a warm terracotta sun. Printed on archival 200 gsm uncoated matte paper.",
     },
     { id: "poster-bergen", title: "Bergen Rain & Timber", category: "City & Pride", placeholder: true, palette: ["#35525e", "#c95b3c", "#f4ecdf"], code: "CP-02", desc: "Placeholder example in City & Pride — Bryggen wooden facades and autumn rain reflections in A4, A3, and 50 × 70 cm." },
@@ -232,8 +232,8 @@
       title: "Matte Acrylic Paint Pens — 24-Colour Set",
       tag: "Studio Favourite",
       price: "~€28 on Amazon",
-      img: "assets/supplies-acrylic-pens.jpg?v=11",
-      webp: "assets/supplies-acrylic-pens.webp?v=11",
+      img: "assets/supplies-acrylic-pens.jpg?v=12",
+      webp: "assets/supplies-acrylic-pens.webp?v=12",
       amazonUrl: "https://www.amazon.com/s?k=matte+acrylic+paint+pens+24+set&tag=opuslento-placeholder",
       why: "Opaque, velvety matte coverage that lays flat on 200 gsm uncoated paper with zero bleed-through. The exact look in our interactive slider.",
     },
@@ -291,8 +291,8 @@
           <path d="M58 310 Q150 220 242 310 L242 346 L58 346 Z" fill="${c1}" fill-opacity="0.82"/>
           <circle cx="150" cy="162" r="34" fill="${c2}" fill-opacity="0.88"/>
           <line x1="90" y1="74" x2="210" y2="74" stroke="${c1}" stroke-opacity="0.4" stroke-width="1.5"/>
-          <text x="150" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" letter-spacing="2.2" fill="${c1}" fill-opacity="0.7">${p.code} &middot; EXAMPLE</text>
-          <text x="150" y="378" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="13" fill="${c1}" fill-opacity="0.85">${p.category}</text>
+          <text x="150" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" letter-spacing="2.2" fill="${c1}" fill-opacity="0.7">${p.category.toUpperCase()}</text>
+          <text x="150" y="384" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="15" fill="${c1}" fill-opacity="0.85">${p.title}</text>
         </svg>
       </div>
     `;
@@ -424,21 +424,8 @@
         ? `<picture><source srcset="${p.webp}" type="image/webp" /><img src="${p.img}" alt="${p.title} poster print" loading="lazy" /></picture>`
         : makePosterPlaceholderSvg(p);
       return `
-        <article class="cat-card poster-card" data-open-type="poster" data-open-id="${p.id}" tabindex="0" role="button" aria-label="View ${p.title} poster">
-          <div class="cat-card-media poster-card-media">
-            ${media}
-            <span class="cat-badge ${p.placeholder ? 'badge-ph' : 'badge-live'}">${p.placeholder ? 'Example Placeholder' : 'Live Example'}</span>
-          </div>
-          <div class="cat-card-body">
-            <h3>${p.title}</h3>
-            <div class="size-pills-mini" aria-label="Available sizes">
-              <span>A4</span><span>A3</span><span>50 &times; 70 cm</span>
-            </div>
-            <div class="cat-card-foot">
-              <span class="cat-price">From €24</span>
-              
-            </div>
-          </div>
+        <article class="poster-tile" data-open-type="poster" data-open-id="${p.id}" tabindex="0" role="button" aria-label="${p.title} poster. View size options and details">
+          ${media}
         </article>
       `;
     }).join("");
