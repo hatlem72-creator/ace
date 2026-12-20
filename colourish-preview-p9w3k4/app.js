@@ -188,20 +188,21 @@
 
   // --- TAB 2: POSTERS (20 across 4 categories) ---
   const POSTERS = [
-    // Category 1: City & Pride (5)
+    // Category 1: Cats (6 real Born and Breed posters)
     {
       id: "poster-plovdiv",
       title: "Born and Breed — Plovdiv",
-      category: "City & Pride",
+      category: "Cats",
       placeholder: false,
       img: "assets/poster-plovdiv.jpg?v=12",
       webp: "assets/poster-plovdiv.webp?v=12",
       desc: "Three tartan-scarf cats standing proud in front of Plovdiv's Roman amphitheatre and Old Town hills under a warm terracotta sun. Printed on archival 200 gsm uncoated matte paper.",
     },
-    { id: "poster-bergen", title: "Bergen Rain & Timber", category: "City & Pride", placeholder: true, palette: ["#35525e", "#c95b3c", "#f4ecdf"], code: "CP-02", desc: "Placeholder example in City & Pride — Bryggen wooden facades and autumn rain reflections in A4, A3, and 50 × 70 cm." },
-    { id: "poster-cph", title: "Copenhagen Morning Bikes", category: "City & Pride", placeholder: true, palette: ["#1e4d45", "#e2b04b", "#f6efe3"], code: "CP-03", desc: "Placeholder example in City & Pride — canal-side bicycles and warm brick townhouses in A4, A3, and 50 × 70 cm." },
-    { id: "poster-lisbon", title: "Lisbon Tram 28", category: "City & Pride", placeholder: true, palette: ["#d18b2d", "#c95b3c", "#f7f0e4"], code: "CP-04", desc: "Placeholder example in City & Pride — ochre tram winding past azulejo tiles in A4, A3, and 50 × 70 cm." },
-    { id: "poster-kyoto", title: "Kyoto Quiet Alley", category: "City & Pride", placeholder: true, palette: ["#4a3c36", "#b85a42", "#f5ede0"], code: "CP-05", desc: "Placeholder example in City & Pride — timber lanterns and evening calm in A4, A3, and 50 × 70 cm." },
+    { id: "poster-tromso", title: "Born and Breed — Tromsø", category: "Cats", palette: ["#1c1b1a","#c95b3c","#f4ecdf"], code: "CAT", img: "assets/poster-tromso.jpg?v=12", webp: "assets/poster-tromso.webp?v=12", desc: "Born and Breed — Tromsø: proud city cats in tartan scarves, a bold collectible print on archival 200 gsm matte paper in A4, A3, and 50 × 70 cm." },
+    { id: "poster-moskva", title: "Born and Breed — Moskva", category: "Cats", palette: ["#1c1b1a","#c95b3c","#f4ecdf"], code: "CAT", img: "assets/poster-moskva.jpg?v=12", webp: "assets/poster-moskva.webp?v=12", desc: "Born and Breed — Moskva: proud city cats in tartan scarves, a bold collectible print on archival 200 gsm matte paper in A4, A3, and 50 × 70 cm." },
+    { id: "poster-tallinn", title: "Born and Breed — Tallinn", category: "Cats", palette: ["#1c1b1a","#c95b3c","#f4ecdf"], code: "CAT", img: "assets/poster-tallinn.jpg?v=12", webp: "assets/poster-tallinn.webp?v=12", desc: "Born and Breed — Tallinn: proud city cats in tartan scarves, a bold collectible print on archival 200 gsm matte paper in A4, A3, and 50 × 70 cm." },
+    { id: "poster-new-york", title: "Born and Breed — New York", category: "Cats", palette: ["#1c1b1a","#c95b3c","#f4ecdf"], code: "CAT", img: "assets/poster-new-york.jpg?v=12", webp: "assets/poster-new-york.webp?v=12", desc: "Born and Breed — New York: proud city cats in tartan scarves, a bold collectible print on archival 200 gsm matte paper in A4, A3, and 50 × 70 cm." },
+    { id: "poster-london", title: "Born and Breed — London", category: "Cats", palette: ["#1c1b1a","#c95b3c","#f4ecdf"], code: "CAT", img: "assets/poster-london.jpg?v=12", webp: "assets/poster-london.webp?v=12", desc: "Born and Breed — London: proud city cats in tartan scarves, a bold collectible print on archival 200 gsm matte paper in A4, A3, and 50 × 70 cm." },
 
     // Category 2: Botanical & Calm (5)
     { id: "poster-olive", title: "Olive Branch Study No. 4", category: "Botanical & Calm", placeholder: true, palette: ["#4d6b57", "#d9c9ad", "#faf5ec"], code: "BC-01", desc: "Placeholder example in Botanical & Calm — soft sage olive boughs on warm cream 200 gsm stock." },
@@ -217,12 +218,11 @@
     { id: "poster-spiral", title: "Spiral Staircase Study", category: "Architecture & Interiors", placeholder: true, palette: ["#2c3539", "#b59a7a", "#f5eee3"], code: "AI-04", desc: "Placeholder example in Architecture & Interiors — rhythmic architectural geometry in warm ink." },
     { id: "poster-atelier", title: "Atelier Table Still Life", category: "Architecture & Interiors", placeholder: true, palette: ["#3a5a52", "#c87654", "#f8f2e8"], code: "AI-05", desc: "Placeholder example in Architecture & Interiors — sketchbooks, brass lamp, and ceramic mugs." },
 
-    // Category 4: Graphic & Character (5)
-    { id: "poster-jazz", title: "Midnight Jazz Trio", category: "Graphic & Character", placeholder: true, palette: ["#253342", "#d99b38", "#f5eee2"], code: "GC-01", desc: "Placeholder example in Graphic & Character — bold mid-century club poster styling." },
-    { id: "poster-vinyl", title: "Slow Sunday Vinyl", category: "Graphic & Character", placeholder: true, palette: ["#c95b3c", "#1f2b29", "#f6efe3"], code: "GC-02", desc: "Placeholder example in Graphic & Character — warm turntable and record sleeve graphic print." },
-    { id: "poster-espresso", title: "The Espresso Club", category: "Graphic & Character", placeholder: true, palette: ["#593827", "#d49b4b", "#f7f0e4"], code: "GC-03", desc: "Placeholder example in Graphic & Character — vintage Italian cafe typography and moka pot." },
-    { id: "poster-lighthouse", title: "Coastal Lighthouse Print", category: "Graphic & Character", placeholder: true, palette: ["#2d4e5c", "#c95b3c", "#f6efe4"], code: "GC-04", desc: "Placeholder example in Graphic & Character — crisp North Sea headland in bold flat colour." },
-    { id: "poster-moon", title: "Paper Moon & Stars", category: "Graphic & Character", placeholder: true, palette: ["#1e4d45", "#e2b857", "#f7f1e6"], code: "GC-05", desc: "Placeholder example in Graphic & Character — playful linocut-inspired celestial print." },
+    // Category 4: Graphic & Abstract (5)
+    { id: "poster-jazz", title: "Midnight Jazz Trio", category: "Graphic & Abstract", placeholder: true, palette: ["#253342", "#d99b38", "#f5eee2"], code: "GC-01", desc: "Placeholder example in Graphic & Abstract — bold mid-century club poster styling." },
+    { id: "poster-vinyl", title: "Slow Sunday Vinyl", category: "Graphic & Abstract", placeholder: true, palette: ["#c95b3c", "#1f2b29", "#f6efe3"], code: "GC-02", desc: "Placeholder example in Graphic & Abstract — warm turntable and record sleeve graphic print." },
+    { id: "poster-espresso", title: "The Espresso Club", category: "Graphic & Abstract", placeholder: true, palette: ["#593827", "#d49b4b", "#f7f0e4"], code: "GC-03", desc: "Placeholder example in Graphic & Abstract — vintage Italian cafe typography and moka pot." },
+    { id: "poster-lighthouse", title: "Coastal Lighthouse Print", category: "Graphic & Abstract", placeholder: true, palette: ["#2d4e5c", "#c95b3c", "#f6efe4"], code: "GC-04", desc: "Placeholder example in Graphic & Abstract — crisp North Sea headland in bold flat colour." },
   ];
 
   // --- TAB 3: SUPPLIES (5 essentials Amazon-curated products) ---
