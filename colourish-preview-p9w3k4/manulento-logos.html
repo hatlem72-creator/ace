@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1200px;
+    height: 860px;
+    background: #faf6ef;
+    color: #1c1b1a;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    padding: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 32px;
+  }
+  .card {
+    background: #fffdf9;
+    border: 1px solid #ebe3d5;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 36px;
+  }
+  .num {
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8b8378;
+  }
+  .sub {
+    position: absolute;
+    bottom: 22px;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: #8b8378;
+  }
+
+  /* Option 1: Editorial split (manu + italic lento) */
+  .logo-1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 76px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    color: #1c1b1a;
+  }
+  .logo-1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: #1e4d45;
+  }
+
+  /* Option 2: Quiet wide-tracked gallery caps */
+  .logo-2-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+  .logo-2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 46px;
+    font-weight: 500;
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
+    text-transform: uppercase;
+    color: #1c1b1a;
+    line-height: 1;
+  }
+  .logo-2-line {
+    width: 48px;
+    height: 1px;
+    background: #c95b3c;
+    opacity: 0.7;
+  }
+
+  /* Option 3: Warm tactile soft serif (Fraunces) */
+  .logo-3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 62px;
+    font-weight: 400;
+    font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 72;
+    letter-spacing: -0.02em;
+    color: #1c1b1a;
+    line-height: 1;
+  }
+  .logo-3 .dot {
+    color: #c95b3c;
+  }
+
+  /* Option 4: Minimal Instrument Serif lowercase */
+  .logo-4 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 82px;
+    font-weight: 400;
+    letter-spacing: 0.015em;
+    color: #1e4d45;
+    line-height: 1;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <span class="num">01</span>
+    <div class="logo-1">manu<em>lento</em></div>
+    <span class="sub">Cormorant Garamond &middot; Roman + Italic</span>
+  </div>
+
+  <div class="card">
+    <span class="num">02</span>
+    <div class="logo-2-wrap">
+      <div class="logo-2">Manulento</div>
+      <div class="logo-2-line"></div>
+    </div>
+    <span class="sub">Wide-tracked gallery caps &middot; Subtle rule</span>
+  </div>
+
+  <div class="card">
+    <span class="num">03</span>
+    <div class="logo-3">Manulento<span class="dot">.</span></div>
+    <span class="sub">Fraunces Soft &middot; Warm &amp; tactile</span>
+  </div>
+
+  <div class="card">
+    <span class="num">04</span>
+    <div class="logo-4">manulento</div>
+    <span class="sub">Instrument Serif &middot; Calm, pure lowercase</span>
+  </div>
+</body>
+</html>
