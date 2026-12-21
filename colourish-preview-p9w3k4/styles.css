@@ -2455,6 +2455,12 @@ body.modal-open {
 .badge-detailed { background: var(--detailed-bg); color: var(--detailed-ink); border-color: transparent; }
 .badge-kids { background: #1e4d45; color: #faf6ef; border-color: transparent; }
 .badge-live { background: #1e4d45; color: #faf6ef; border-color: transparent; }
+.badge-book { background: #1e4d45; color: #faf6ef; border-color: transparent; }
+.badge-bundle { background: #b85d3b; color: #faf6ef; border-color: transparent; }
+.badge-savings { background: #f6e7d8; color: #8c3d20; border-color: rgba(140, 61, 32, 0.22); }
+.cat-price-compare { font-weight: 500; font-size: 0.82rem; color: var(--ink-muted); margin-left: 0.25rem; }
+.pm-price-compare { font-weight: 500; font-size: 0.98rem; color: var(--ink-muted); margin-left: 0.35rem; }
+.pm-price-save { display: inline-block; margin-left: 0.45rem; padding: 0.16rem 0.55rem; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: #f6e7d8; color: #8c3d20; vertical-align: middle; }
 .badge-ph { background: rgba(250, 246, 239, 0.92); color: var(--ink-muted); }
 
 .cat-card-body {

@@ -8,13 +8,89 @@
   // --- TAB 1: LINE ART ---
   const GROWNUP_LINE_ART = [
     {
+      id: "gu-travel-ink-trilogy-bundle",
+      title: "Travel Ink — Complete Trilogy Bundle (Books I–III)",
+      level: "book",
+      levelLabel: "Trilogy Bundle · 30 Plates",
+      badgeClass: "badge-bundle",
+      savingsBadge: "Save €14",
+      meta: "3 A4 Books · 30 Plates · Instant PDF",
+      price: "€34",
+      compareAt: "€48",
+      savingsText: "Save €14 (29% off)",
+      img: "assets/travel-ink-trilogy-bundle.jpg?v=26",
+      webp: "assets/travel-ink-trilogy-bundle.webp?v=26",
+      placeholder: false,
+      desc: "All three Travel Ink A4 printable books in one collector's set — 30 loose fountain-pen urban & coastal plates spanning Paris, Amsterdam, London, Rome, New York, and the Mediterranean. Each book arrives as a 13-page print-ready A4 PDF with a warm-linen watercolour cover, studio note, and 10 curated plates.",
+      specs: [
+        "Includes Book I, Book II & Book III (3 separate 13-page A4 PDFs, 300 DPI)",
+        "30 hand-crafted mixed-city line-art plates — just €1.13 per plate (vs. €8 single sheets)",
+        "Paris, London, Rome, New York, Amsterdam & Mediterranean scenes with candid street life",
+        "Open paper surfaces built for watercolour washes, coloured pencils & fineliners",
+      ],
+    },
+    {
+      id: "gu-travel-ink-book-1",
+      title: "Travel Ink — Book I",
+      level: "book",
+      levelLabel: "A4 Book · 10 Plates",
+      badgeClass: "badge-book",
+      meta: "Grown-Up A4 Book · 13-Page PDF",
+      price: "€16",
+      img: "assets/travel-ink-book-1.jpg?v=26",
+      webp: "assets/travel-ink-book-1.webp?v=26",
+      placeholder: false,
+      desc: "Ten curated urban and coastal fountain-pen line-art plates in a 13-page print-ready A4 PDF: Blossom Corner Café, Montmartre Sidewalk Café, Jordaan Canal & Bicycles, Notting Hill Terrace, Trastevere Fountain Piazza, West Village Brownstone, Harbour Quay & Bicycle, Kensington Cobblestone Mews, Brooklyn Heights Promenade, and Venetian Canal Bridge.",
+      specs: [
+        "13-page instant 300 DPI A4 printable PDF (cover, studio note & 10 plates)",
+        "10 mixed-city plates across Paris, Amsterdam, London, Rome, New York & Venice (€1.60/plate)",
+        "Print at home on 200 gsm uncoated matte or cold-press watercolour paper",
+      ],
+    },
+    {
+      id: "gu-travel-ink-book-2",
+      title: "Travel Ink — Book II",
+      level: "book",
+      levelLabel: "A4 Book · 10 Plates",
+      badgeClass: "badge-book",
+      meta: "Grown-Up A4 Book · 13-Page PDF",
+      price: "€16",
+      img: "assets/travel-ink-book-2.jpg?v=26",
+      webp: "assets/travel-ink-book-2.webp?v=26",
+      placeholder: false,
+      desc: "Ten curated city and café fountain-pen line-art plates in a 13-page print-ready A4 PDF: Sunlit Courtyard Umbrella, Seine Bouquinistes & Notre-Dame, Canal-Side Flower Stall, The Corner Pub, Trattoria Alley & Vespa, Central Park Bow Bridge, Le Marais Patisserie, Brouwersgracht Houseboats, Soho Bookshop & Café, and SoHo Cast-Iron Corner.",
+      specs: [
+        "13-page instant 300 DPI A4 printable PDF (cover, studio note & 10 plates)",
+        "10 mixed-city plates across Paris, Amsterdam, London, Rome, New York & the Mediterranean (€1.60/plate)",
+        "Print at home on 200 gsm uncoated matte or cold-press watercolour paper",
+      ],
+    },
+    {
+      id: "gu-travel-ink-book-3",
+      title: "Travel Ink — Book III",
+      level: "book",
+      levelLabel: "A4 Book · 10 Plates",
+      badgeClass: "badge-book",
+      meta: "Grown-Up A4 Book · 13-Page PDF",
+      price: "€16",
+      img: "assets/travel-ink-book-3.jpg?v=26",
+      webp: "assets/travel-ink-book-3.webp?v=26",
+      placeholder: false,
+      desc: "Ten curated streetscape and courtyard fountain-pen line-art plates in a 13-page print-ready A4 PDF: Piazza Navona Sidewalk Café, Nine Streets Brown Café, Neal's Yard Courtyard, Montmartre Cobblestone Lane, Archway & Bell Tower, Lower East Side Fire Escapes, Roman Courtyard Arch & Cypress, Magere Brug & Amstel Quay, Village Bakery Corner, and Vineyard Pergola Terrace.",
+      specs: [
+        "13-page instant 300 DPI A4 printable PDF (cover, studio note & 10 plates)",
+        "10 mixed-city plates across Rome, Amsterdam, London, Paris, New York & Tuscany (€1.60/plate)",
+        "Print at home on 200 gsm uncoated matte or cold-press watercolour paper",
+      ],
+    },
+    {
       id: "gu-ink-01-blossom-cafe",
       title: "Blossom Corner Café",
       level: "medium",
       levelLabel: "Medium",
       price: "€8",
-      img: "assets/ink-01-blossom-cafe.jpg?v=25",
-      webp: "assets/ink-01-blossom-cafe.webp?v=25",
+      img: "assets/ink-01-blossom-cafe.jpg?v=26",
+      webp: "assets/ink-01-blossom-cafe.webp?v=26",
       placeholder: false,
       desc: "Loose fountain-pen urban sketch of a sunlit European corner café under trailing spring blossoms, with open stone walls and cobbled paving ready for soft watercolour washes or coloured pencils.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 01", "Open white surfaces built for watercolour washes, pencils & fineliners"],
@@ -25,8 +101,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/ink-02-archway-alley.jpg?v=25",
-      webp: "assets/ink-02-archway-alley.webp?v=25",
+      img: "assets/ink-02-archway-alley.jpg?v=26",
+      webp: "assets/ink-02-archway-alley.webp?v=26",
       placeholder: false,
       desc: "Expressive ink study looking down a cobbled old-town lane through a weathered stone archway toward a sunlit bell tower, wrought-iron balconies, and tall wooden doors.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 02", "Rich architectural texture for layered coloured pencils & wash"],
@@ -37,8 +113,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€8",
-      img: "assets/ink-03-courtyard-umbrella.jpg?v=25",
-      webp: "assets/ink-03-courtyard-umbrella.webp?v=25",
+      img: "assets/ink-03-courtyard-umbrella.jpg?v=26",
+      webp: "assets/ink-03-courtyard-umbrella.webp?v=26",
       placeholder: false,
       desc: "Quiet café courtyard beneath a wide canvas umbrella, flanked by shuttered stone facades, terracotta planters, and airy sketched cobbles that fade into clean sketchbook margins.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 03", "Balanced open planes for relaxed watercolour or pencil sessions"],
@@ -49,8 +125,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€8",
-      img: "assets/ink-04-terracotta-steps.jpg?v=25",
-      webp: "assets/ink-04-terracotta-steps.webp?v=25",
+      img: "assets/ink-04-terracotta-steps.jpg?v=26",
+      webp: "assets/ink-04-terracotta-steps.webp?v=26",
       placeholder: false,
       desc: "Worn Mediterranean stone steps rising to a recessed lattice doorway beneath tiled eaves and a trailing vine — generous open plaster walls made for warm ochre and terracotta washes.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 04", "Print on 200 gsm uncoated matte or cold-press watercolour paper"],
@@ -61,8 +137,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/ink-05-harbour-bicycle.jpg?v=25",
-      webp: "assets/ink-05-harbour-bicycle.webp?v=25",
+      img: "assets/ink-05-harbour-bicycle.jpg?v=26",
+      webp: "assets/ink-05-harbour-bicycle.webp?v=26",
       placeholder: false,
       desc: "Original Mediterranean harbourside study: a shuttered townhouse draped in bougainvillea, a wicker-basket bicycle by the door, stone quay steps, a moored wooden skiff, and the old sea wall across the bay.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 05", "Fine water ripples & masonry ready for glazing with pencils or wash"],
@@ -73,8 +149,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/ink-06-venetian-bridge.jpg?v=25",
-      webp: "assets/ink-06-venetian-bridge.webp?v=25",
+      img: "assets/ink-06-venetian-bridge.jpg?v=26",
+      webp: "assets/ink-06-venetian-bridge.webp?v=26",
       placeholder: false,
       desc: "Arched stone footbridge over a quiet Venetian canal flanked by weathered shuttered palazzi, wrought-iron flower balconies, striped mooring poles, and a moored gondola on gently rippled water.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 06", "Layered architectural perspective for multi-evening focus"],
@@ -85,8 +161,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€8",
-      img: "assets/ink-07-village-bakery.jpg?v=25",
-      webp: "assets/ink-07-village-bakery.webp?v=25",
+      img: "assets/ink-07-village-bakery.jpg?v=26",
+      webp: "assets/ink-07-village-bakery.webp?v=26",
       placeholder: false,
       desc: "Sunlit Provençal stone boulangerie with a striped canvas awning, arched window full of woven bread baskets, a weathered bench, and a potted olive tree along a cobbled village lane.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 07", "Crisp hand-lettered fascia & open stonework for soft washes"],
@@ -97,8 +173,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€8",
-      img: "assets/ink-08-old-town-bookshop.jpg?v=25",
-      webp: "assets/ink-08-old-town-bookshop.webp?v=25",
+      img: "assets/ink-08-old-town-bookshop.jpg?v=26",
+      webp: "assets/ink-08-old-town-bookshop.webp?v=26",
       placeholder: false,
       desc: "Narrow European streetfront bookshop with a multi-paned bay window, outdoor wooden book crates stacked with paperbacks, a wrought-iron lantern, potted geraniums, and a blank signboard ready to personalise.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 08", "Open lime-washed facade ideal for subtle coloured-pencil shading"],
@@ -109,8 +185,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/ink-09-vineyard-pergola.jpg?v=25",
-      webp: "assets/ink-09-vineyard-pergola.webp?v=25",
+      img: "assets/ink-09-vineyard-pergola.jpg?v=26",
+      webp: "assets/ink-09-vineyard-pergola.webp?v=26",
       placeholder: false,
       desc: "Peaceful Tuscan stone terrace beneath a timber pergola draped with grapevines, a wrought-iron table set with a wine carafe and two glasses, and terracotta pots overlooking rolling cypress hills.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 09", "Botanical foliage & distant hills built for gentle watercolour glazes"],
@@ -121,8 +197,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€8",
-      img: "assets/ink-10-lighthouse-path.jpg?v=25",
-      webp: "assets/ink-10-lighthouse-path.webp?v=25",
+      img: "assets/ink-10-lighthouse-path.jpg?v=26",
+      webp: "assets/ink-10-lighthouse-path.webp?v=26",
       placeholder: false,
       desc: "Winding Mediterranean stone footpath bordered by a dry-stone wall, wild coastal herbs, and a gnarled olive tree climbing toward a whitewashed headland lighthouse and a calm bay with a distant sailboat.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Hand-crafted loose fountain-pen line work — Travel Ink Series 10", "Expansive open sky & sea ripples for airy watercolour or pencils"],
@@ -133,8 +209,8 @@
       level: "bold",
       levelLabel: "Bold & Easy",
       price: "€6",
-      img: "assets/crew1-bold-line.jpg?v=25",
-      webp: "assets/crew1-bold-line.webp?v=25",
+      img: "assets/crew1-bold-line.jpg?v=26",
+      webp: "assets/crew1-bold-line.webp?v=26",
       placeholder: false,
       desc: "Chunky, welcoming outlines of a cosy evening parlour — built for a single relaxed hour with acrylic paint pens or soft-core pencils.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Thick, forgiving lines for matte acrylic pens", "Includes colour-mood reference guide"],
@@ -145,8 +221,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€7",
-      img: "assets/crew1-medium-line.jpg?v=25",
-      webp: "assets/crew1-medium-line.webp?v=25",
+      img: "assets/crew1-medium-line.jpg?v=26",
+      webp: "assets/crew1-medium-line.webp?v=26",
       placeholder: false,
       desc: "Balanced botanical details, woven textiles, and warm lamp glow. Ideal for a quiet weekend at the kitchen table.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Balanced line weight for pencils & fine-tip acrylics", "Beginner-friendly with room for shading"],
@@ -157,8 +233,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/crew1-detailed-line.jpg?v=25",
-      webp: "assets/crew1-detailed-line.webp?v=25",
+      img: "assets/crew1-detailed-line.jpg?v=26",
+      webp: "assets/crew1-detailed-line.webp?v=26",
       placeholder: false,
       desc: "Intricate wallpaper patterns, leafy silhouettes, and tiny studio objects to get happily lost in across several evenings.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Fine crisp lines for 0.7 mm detail pens & pencils", "Frame-worthy composition once completed"],
@@ -169,8 +245,8 @@
       level: "medium",
       levelLabel: "Medium",
       price: "€7",
-      img: "assets/crew2-line.jpg?v=25",
-      webp: "assets/crew2-line.webp?v=25",
+      img: "assets/crew2-line.jpg?v=26",
+      webp: "assets/crew2-line.webp?v=26",
       placeholder: false,
       desc: "String lights, potted figs, and late-summer city silhouettes. Looks striking in deep indigo, terracotta, and warm ochre.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Medium detail — 2 to 4 calm sessions", "Pairs beautifully with matte acrylic pens"],
@@ -181,8 +257,8 @@
       level: "detailed",
       levelLabel: "Detailed",
       price: "€8",
-      img: "assets/crew3-line.jpg?v=25",
-      webp: "assets/crew3-line.webp?v=25",
+      img: "assets/crew3-line.jpg?v=26",
+      webp: "assets/crew3-line.webp?v=26",
       placeholder: false,
       desc: "Glasshouse shelves packed with terracotta pots, ferns, and trailing vines — our flagship slow-craft study.",
       specs: ["Instant 300 DPI printable PDF (A4, A3 & A2)", "Rich botanical detail for deep focus", "Print on 200 gsm uncoated matte paper"],
@@ -471,22 +547,30 @@
 
     const filteredGU = GROWNUP_LINE_ART.filter((item) => levelFilter === "all" || item.level === levelFilter);
     grownupGrid.innerHTML = filteredGU.map((item) => {
-      const levelClass = item.level === "bold" ? "badge-bold" : item.level === "medium" ? "badge-medium" : "badge-detailed";
+      const levelClass = item.badgeClass || (item.level === "bold" ? "badge-bold" : item.level === "medium" ? "badge-medium" : "badge-detailed");
       const media = item.img
         ? `<picture><source srcset="${item.webp}" type="image/webp" /><img src="${item.img}" alt="${item.title}" loading="lazy" /></picture>`
         : makeLinePlaceholderSvg(item);
+      const secondBadge = item.savingsBadge
+        ? `<span class="cat-badge badge-savings">${item.savingsBadge}</span>`
+        : item.placeholder
+        ? '<span class="cat-badge badge-ph">Placeholder</span>'
+        : '';
+      const priceHtml = item.compareAt
+        ? `${item.price} <s class="cat-price-compare">${item.compareAt}</s>`
+        : item.price;
       return `
         <article class="cat-card" data-open-type="line-gu" data-open-id="${item.id}" tabindex="0" role="button" aria-label="View ${item.title}">
           <div class="cat-card-media">
             ${media}
             <span class="cat-badge ${levelClass}">${item.levelLabel}</span>
-            ${item.placeholder ? '<span class="cat-badge badge-ph">Placeholder</span>' : ''}
+            ${secondBadge}
           </div>
           <div class="cat-card-body">
             <h3>${item.title}</h3>
-            <p class="cat-card-meta">Grown-Up &middot; Instant PDF</p>
+            <p class="cat-card-meta">${item.meta || "Grown-Up &middot; Instant PDF"}</p>
             <div class="cat-card-foot">
-              <span class="cat-price">${item.price}</span>
+              <span class="cat-price">${priceHtml}</span>
               <span class="cat-action">Details &rarr;</span>
             </div>
           </div>
@@ -684,9 +768,11 @@
       pmMedia.innerHTML = item.img
         ? `<picture><source srcset="${item.webp}" type="image/webp" /><img src="${item.img}" alt="${item.title}" /></picture>`
         : makeLinePlaceholderSvg(item);
-      pmBadges.innerHTML = `<span class="cat-badge ${item.placeholder ? 'badge-ph' : 'badge-live'}">${item.levelLabel || item.badge}</span>`;
+      pmBadges.innerHTML = `<span class="cat-badge ${item.badgeClass || (item.placeholder ? 'badge-ph' : 'badge-live')}">${item.levelLabel || item.badge}</span>${item.savingsText ? `<span class="cat-badge badge-savings">${item.savingsText}</span>` : ''}`;
       pmTitle.textContent = item.title;
-      pmPrice.textContent = item.price;
+      pmPrice.innerHTML = item.compareAt
+        ? `${item.price} <s class="pm-price-compare">${item.compareAt}</s> <span class="pm-price-save">${item.savingsText || ''}</span>`
+        : item.price;
       pmDesc.textContent = item.desc;
       pmSizes.hidden = true;
       pmSpecs.innerHTML = item.specs.map((s) => `<li>${s}</li>`).join("");
@@ -738,6 +824,12 @@
   }
 
   // --- Initial render & URL param routing ---
+  const initParams = new URLSearchParams(window.location.search);
+  const initialLevel = initParams.get("level");
+  if (initialLevel && document.querySelector(`[data-level="${initialLevel}"]`)) {
+    levelFilter = initialLevel;
+    document.querySelectorAll("[data-level]").forEach((b) => b.classList.toggle("is-active", b.dataset.level === initialLevel));
+  }
   renderLineArt();
   renderPosters();
   renderSupplies();
